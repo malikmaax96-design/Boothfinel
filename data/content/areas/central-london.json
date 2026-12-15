@@ -24,12 +24,12 @@
       "heading": "Booths that fit a city-centre room",
       "paragraphs": [
         "The LCD SlimPod suits the centre better than anything else in our range. It is 36 centimetres wide, stands on 1.5m by 2m of floor, runs from a single plug and includes smart background removal, so a plain corner of a boardroom becomes any backdrop you like without a green screen. The GIF Booth uses the same slim hardware for digital-only events, which is exactly what agencies want for launches and press nights in Soho and Shoreditch.",
-        "The Retro Pod brings an inbuilt printer and a tidy footprint to venues that like classic photo-strip prints, while the Selfie Mirror Pod gives hotels and clubs a DSLR-quality mirror experience on a 2m by 2m patch of floor. The full Magic Mirror still books well for ballroom weddings in Mayfair and Westminster, where the room is large enough to show it off."
+        "The Retro Pod brings a vintage wooden tripod and a glowing LED frame to venues that like classic photo-strip prints, while the Selfie Mirror Pod gives hotels and clubs a DSLR-quality mirror experience on a 2m by 2m patch of floor. The full Magic Mirror still books well for ballroom weddings in Mayfair and Westminster, where the room is large enough to show it off."
       ],
       "list": [
         "LCD SlimPod: narrowest footprint, most affordable, background removal built in",
         "GIF Booth: digital-only, instant QR and email delivery, ideal for launches",
-        "Retro Pod: inbuilt printer, minimal cables, classic strip prints",
+        "Retro Pod: vintage wooden tripod, LED frame, classic strip prints",
         "Selfie Mirror Pod: DSLR mirror on 2m by 2m of floor",
         "Magic Mirror: full-length showpiece for ballroom weddings"
       ]
@@ -52,7 +52,7 @@
   "popularBooths": [
     { "slug": "lcd-slimpod", "reason": "At 36cm wide with one plug and built-in background removal, it fits the small private rooms and boardrooms of the centre." },
     { "slug": "gif-booth", "reason": "Agencies and brands in Soho and Shoreditch want instant digital content for launches, and this has the smallest footprint of all." },
-    { "slug": "retro-pod", "reason": "The inbuilt printer and minimal cabling keep a listed room tidy while still giving guests classic strip prints." },
+    { "slug": "retro-pod", "reason": "The vintage wooden tripod sits comfortably in a listed room while still giving guests classic strip prints." },
     { "slug": "selfie-mirror-pod", "reason": "A DSLR mirror experience on 2m by 2m of floor suits hotel suites and members' clubs that cannot spare more space." }
   ],
   "faqs": [

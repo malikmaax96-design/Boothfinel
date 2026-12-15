@@ -17,11 +17,11 @@
       "heading": "Booths that suit riverside hotels and golf clubs",
       "paragraphs": [
         "Wedding receptions here are often in hotels with river views at Greenwich and Woolwich, in golf clubs across Bromley, Bexley and Chislehurst, or in Georgian halls around Blackheath, and the Magic Mirror suits all three. It is a full-length interactive mirror with animations and games, takes eight guests per shot, prints for each of them and comes with a guest book that the attendant fills as the evening goes on.",
-        "The Retro Pod is popular with couples who like the classic photo-strip look; its inbuilt printer means a single tidy unit with minimal cabling, which matters in older rooms with few sockets. For halls and proms the LCD SlimPod is the affordable all-rounder, and the Party Booth, an enclosed curtained booth for up to eight, is the one teenagers ask for by name."
+        "The Retro Pod is popular with couples who like the classic photo-strip look; its wooden tripod and glowing LED frame look at home in older rooms, and it runs from one standard socket. For halls and proms the LCD SlimPod is the affordable all-rounder, and the Party Booth, an enclosed curtained booth for up to eight, is the one teenagers ask for by name."
       ],
       "list": [
         "Magic Mirror: riverside hotels, golf clubs and Georgian halls",
-        "Retro Pod: classic strips, inbuilt printer, tidy footprint",
+        "Retro Pod: classic strips, vintage wooden tripod, LED frame",
         "LCD SlimPod: village halls, school halls and budget-conscious parties",
         "Party Booth: proms and 18ths"
       ]
@@ -50,7 +50,7 @@
   ],
   "popularBooths": [
     { "slug": "magic-mirror", "reason": "Riverside hotel and golf club weddings across Greenwich, Bexley and Bromley want the full-length mirror with a guest book." },
-    { "slug": "retro-pod", "reason": "Georgian halls and older rooms around Blackheath have few sockets, and the inbuilt printer keeps cabling to a minimum." },
+    { "slug": "retro-pod", "reason": "Georgian halls and older rooms around Blackheath suit its vintage wooden tripod, and it runs from one standard socket." },
     { "slug": "lcd-slimpod", "reason": "Village halls toward the Kent border and school proms get the affordable all-rounder with the smallest print footprint." },
     { "slug": "party-booth", "reason": "Proms and 18ths in Bexley and Bromley hotel suites ask for the curtained booth by name." }
   ],

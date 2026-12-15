@@ -24,12 +24,12 @@
       "heading": "The booths West Sussex clients book most",
       "paragraphs": [
         "Weddings dominate the summer calendar here, and the Magic Mirror is the one most couples ask for by name. Its full-length screen, on-screen animations and a print for everyone in the shot work beautifully in a barn or a country house drawing room, and the guest book it comes with ends up as a keepsake. For tighter rooms, the LCD SlimPod is the affordable all-rounder: a touchscreen pod that needs just one socket, removes backgrounds without a green screen and still gives two prints per session.",
-        "The Retro Pod has become a strong choice for the county's vintage-leaning weddings and milestone birthdays, thanks to its classic photo-strip prints and an inbuilt printer that keeps cables tidy. For larger wedding receptions and corporate launches near Gatwick, the 360 Booth adds slow-motion video with music and instant sharing; we confirm its space and power requirements for your venue at quote stage."
+        "The Retro Pod has become a strong choice for the county's vintage-leaning weddings and milestone birthdays, thanks to its classic photo-strip prints and its vintage wooden tripod. For larger wedding receptions and corporate launches near Gatwick, the 360 Booth adds slow-motion video with music and instant sharing; we confirm its space and power requirements for your venue at quote stage."
       ],
       "list": [
         "Magic Mirror: full-length wedding favourite with guest book included",
         "LCD SlimPod: slim footprint, one plug, packages from £299",
-        "Retro Pod: photo-strip prints with an inbuilt printer",
+        "Retro Pod: photo-strip prints from a vintage wooden tripod booth",
         "360 Booth: slow-motion video for big receptions and launches"
       ]
     },
@@ -52,7 +52,7 @@
   "popularBooths": [
     { "slug": "magic-mirror", "reason": "The full-length mirror suits the county's barn and country estate weddings, where there is room for a 2m by 2m footprint and the guest book becomes a keepsake." },
     { "slug": "lcd-slimpod", "reason": "Compact seafront hotel function rooms around Worthing and Shoreham need a slim pod that runs from one socket and fits without blocking the dance floor." },
-    { "slug": "retro-pod", "reason": "Vintage-styled weddings in South Downs barns love the classic photo-strip prints, and the inbuilt printer keeps cables off uneven floors." },
+    { "slug": "retro-pod", "reason": "Vintage-styled weddings in South Downs barns love the classic photo-strip prints and the wooden tripod look." },
     { "slug": "360-booth", "reason": "Corporate launches and large receptions in the Gatwick hotels around Crawley want shareable slow-motion video for social media." }
   ],
   "faqs": [

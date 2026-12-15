@@ -12,6 +12,19 @@
       </div>
     </section>
 {{> sections}}
+    {{#if gallery}}<section class="event-gallery section" id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">{{gallery.eyebrow}}</p>
+          <h2 class="section-title">{{gallery.heading}}</h2>
+          <p class="section-desc">{{gallery.intro}}</p>
+        </div>
+        <div class="event-gallery-grid">
+          {{#each gallery.figures}}{{{this}}}
+          {{/each}}
+        </div>
+      </div>
+    </section>{{/if}}
     <section class="bd-specs section" id="specs">
       <div class="container">
         <div class="section-header reveal">

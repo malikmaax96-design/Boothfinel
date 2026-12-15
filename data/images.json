@@ -50,5 +50,59 @@
   "logo": {
     "w": 146,
     "h": 112
+  },
+  "vintage-retro-pod-christmas-party": {
+    "w": 1179,
+    "h": 1546,
+    "sw": 800,
+    "sh": 1049,
+    "smallSuffix": "-800",
+    "jpgSuffix": "",
+    "alt": "Promotional image of the Boothdrop Vintage Retro Pod, a wooden tripod photo booth with a glowing warm LED frame and touchscreen, styled for a Christmas party"
+  },
+  "vintage-retro-pod-event-setup-1": {
+    "w": 1512,
+    "h": 2016,
+    "sw": 800,
+    "sh": 1067,
+    "smallSuffix": "-800",
+    "jpgSuffix": "",
+    "alt": "Boothdrop Vintage Retro Pod, a wooden tripod photo booth with a glowing white LED frame, set up at an event with a printer beneath it and props on a table"
+  },
+  "vintage-retro-pod-event-setup-2": {
+    "w": 1512,
+    "h": 2016,
+    "sw": 800,
+    "sh": 1067,
+    "smallSuffix": "-800",
+    "jpgSuffix": "",
+    "alt": "Boothdrop Vintage Retro Pod with a glowing blue LED frame and a touch-to-start screen, set up on a wooden floor at an event beside a table of colourful props"
+  },
+  "vintage-retro-pod-event-setup-3": {
+    "w": 1512,
+    "h": 2016,
+    "sw": 800,
+    "sh": 1067,
+    "smallSuffix": "-800",
+    "jpgSuffix": "",
+    "alt": "Side view of the Boothdrop Vintage Retro Pod glowing blue in a large event room with a parquet floor, with a props table and photo printer next to it"
+  },
+  "vintage-retro-pod-event-setup-4": {
+    "w": 1512,
+    "h": 2016,
+    "sw": 800,
+    "sh": 1067,
+    "smallSuffix": "-800",
+    "jpgSuffix": "",
+    "alt": "Boothdrop Vintage Retro Pod lit by its white LED frame in a dimly lit event room, with wigs and garlands on the props table and a printer under the tripod"
+  },
+  "vintage-retro-pod-event-setup-5": {
+    "w": 1512,
+    "h": 2016,
+    "sw": 800,
+    "sh": 1067,
+    "smallSuffix": "-800",
+    "jpgSuffix": "",
+    "alt": "Back view of the Boothdrop Vintage Retro Pod on its wooden tripod, with an orange wig prop on top, a props table to the left and the printer on the floor"
   }
 }

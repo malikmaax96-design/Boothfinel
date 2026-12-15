@@ -3,7 +3,8 @@
         {{#each sections}}<div class="prose-block reveal">
           <h2>{{heading}}</h2>
           {{#each paragraphs}}<p>{{{this}}}</p>
-          {{/each}}{{#if list}}<ul class="check-list">
+          {{/each}}{{#if figureHtml}}{{{figureHtml}}}
+          {{/if}}{{#if list}}<ul class="check-list">
             {{#each list}}<li>{{this}}</li>
             {{/each}}
           </ul>{{/if}}

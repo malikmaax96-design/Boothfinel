@@ -41,7 +41,7 @@
     {
       "heading": "Which booths work for Chelmsford events",
       "paragraphs": [
-        "The Magic Mirror is the most booked booth for Chelmsford weddings, especially in barns with rustic timber and soft lighting, where the full-length mirror looks striking. The Retro Pod, with inbuilt printer and classic strip prints, suits the same venues on a smaller budget and keeps cabling to a minimum on uneven floors. The Inflatable Booth makes a statement at larger receptions and Christmas parties where the glow can be set to the theme colour, and the LCD SlimPod is the budget-friendly choice for proms and birthdays.",
+        "The Magic Mirror is the most booked booth for Chelmsford weddings, especially in barns with rustic timber and soft lighting, where the full-length mirror looks striking. The Retro Pod, with its wooden tripod and classic strip prints, suits the same venues on a smaller budget. The Inflatable Booth makes a statement at larger receptions and Christmas parties where the glow can be set to the theme colour, and the LCD SlimPod is the budget-friendly choice for proms and birthdays.",
         "Every booth comes with an attendant, a box of props and a template designed around your names, school crest or company logo. Print booths add a guest book for messages, and all of them share digital copies by email on the night so guests leave with something in hand and something on their phone."
       ]
     },
@@ -54,7 +54,7 @@
   ],
   "popularBooths": [
     { "slug": "magic-mirror", "reason": "Converted barns in the villages around the city show the full-length mirror at its best under soft lighting." },
-    { "slug": "retro-pod", "reason": "The inbuilt printer keeps cabling tidy on uneven barn floors and the strip prints suit a rustic reception." },
+    { "slug": "retro-pod", "reason": "The wooden tripod and strip prints suit a rustic barn reception, and the guest book keeps a copy of every photo." },
     { "slug": "inflatable-booth", "reason": "Christmas parties and large receptions at hotels and showground-style venues want a glowing centrepiece." },
     { "slug": "lcd-slimpod", "reason": "The affordable pick for proms at golf clubs and birthdays at sports clubs and village halls." }
   ],
@@ -73,7 +73,7 @@
     },
     {
       "q": "The barn has limited power. Which booth is best?",
-      "a": "The Retro Pod is ideal: its inbuilt printer means one socket and almost no cabling. The LCD SlimPod and Magic Mirror also run from a single socket. Send us the socket position and we will place the booth where the cable run is shortest and safest."
+      "a": "The Retro Pod, LCD SlimPod and Magic Mirror each run from a single standard socket. Send us the socket position and we will place the booth where the cable run is shortest and safest."
     },
     {
       "q": "Can the booth go in a marquee on a parkland lawn?",

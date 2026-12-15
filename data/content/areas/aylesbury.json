@@ -34,7 +34,7 @@
     {
       "heading": "Booths that suit Aylesbury events",
       "paragraphs": [
-        "The Retro Pod is a quiet favourite here. Its inbuilt printer means minimal cabling, a tidy 1.5-metre square footprint and classic photo-strip prints that look right in a rustic barn or a village hall. The Magic Mirror is the pick for weddings with a bigger budget and a grander room, and the LCD SlimPod is the all-rounder for birthdays, proms and corporate parties, offering smart background removal without a green screen and two prints per session plus digital copies.",
+        "The Retro Pod is a quiet favourite here. Its wooden tripod and glowing LED frame give it a vintage look, and the classic photo-strip prints feel right in a rustic barn or a village hall. The Magic Mirror is the pick for weddings with a bigger budget and a grander room, and the LCD SlimPod is the all-rounder for birthdays, proms and corporate parties, offering smart background removal without a green screen and two prints per session plus digital copies.",
         "Whichever booth you choose, the attendant brings a box of stick props, a guest book for print booths and a print template designed around your names, date or logo. Guests get their prints on the night and the digital copies follow by email."
       ]
     },
@@ -53,7 +53,7 @@
     }
   ],
   "popularBooths": [
-    { "slug": "retro-pod", "reason": "The inbuilt printer and strip-style prints suit rustic barns and village halls where cabling needs to stay minimal." },
+    { "slug": "retro-pod", "reason": "The wooden tripod and strip-style prints suit the rustic barns and village halls around the town." },
     { "slug": "magic-mirror", "reason": "Golf club and hotel weddings around the town give the full-length mirror a room worthy of it." },
     { "slug": "lcd-slimpod", "reason": "The value choice for proms, community centre birthdays and corporate Christmas parties across the Vale." }
   ],

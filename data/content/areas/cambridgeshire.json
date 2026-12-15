@@ -23,12 +23,12 @@
     {
       "heading": "Booths suited to Cambridgeshire bookings",
       "paragraphs": [
-        "The LCD SlimPod is the booth we send to Cambridgeshire most often. At 36 centimetres wide it fits through a college doorway or into a corner of a village hall, and its prints, GIFs and background removal cover most needs from £299. The Retro Pod, with its inbuilt printer and tidy cabling, is a favourite for barn weddings around Ely and Huntingdon where the classic strip prints match a rustic style.",
+        "The LCD SlimPod is the booth we send to Cambridgeshire most often. At 36 centimetres wide it fits through a college doorway or into a corner of a village hall, and its prints, GIFs and background removal cover most needs from £299. The Retro Pod, with its wooden tripod and glowing LED frame, is a favourite for barn weddings around Ely and Huntingdon where the classic strip prints match a rustic style.",
         "For May Balls, student events and proms, the enclosed Party Booth gives groups of up to eight a curtained space to be silly in, with two prints a session. Science park and biomedical campus companies in and around Cambridge choose the GIF Booth for digital-only sharing with a branded overlay at launches and summer parties."
       ],
       "list": [
         "LCD SlimPod: slimmest print booth, fits college and hall doorways",
-        "Retro Pod: inbuilt printer, classic strips for barn weddings",
+        "Retro Pod: vintage wooden tripod, classic strips for barn weddings",
         "Party Booth: enclosed fun for balls, proms and birthdays",
         "GIF Booth: digital-only for science park events"
       ]
@@ -50,7 +50,7 @@
   ],
   "popularBooths": [
     { "slug": "lcd-slimpod", "reason": "At 36cm wide it passes through college doorways and village hall entrances, and it is the most affordable booth for Fenland parties." },
-    { "slug": "retro-pod", "reason": "Barn weddings around Ely and Huntingdon favour its inbuilt printer, minimal cabling and classic strip prints." },
+    { "slug": "retro-pod", "reason": "Barn weddings around Ely and Huntingdon favour its vintage wooden tripod, LED frame and classic strip prints." },
     { "slug": "party-booth", "reason": "May Balls, student events and school proms love an enclosed curtained booth that holds eight friends at once." },
     { "slug": "gif-booth", "reason": "Science park and biomedical campus launches want digital-only sharing with a branded overlay and the smallest footprint." }
   ],

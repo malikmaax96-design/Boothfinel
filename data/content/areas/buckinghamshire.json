@@ -30,10 +30,10 @@
     {
       "heading": "Popular booth choices across the county",
       "paragraphs": [
-        "The Retro Pod has found a real following in Buckinghamshire, especially for weddings in rustic barns, because its photo-strip prints and inbuilt printer give a classic look with almost no cabling on show. The Magic Mirror is the full-length showpiece for country house weddings. For corporate launches and bigger receptions in Milton Keynes, the 360 Booth creates slow-motion video clips with music and overlays that guests share straight away; we confirm its space and power needs with your venue at quote stage. The LCD SlimPod is the value option that fits almost anywhere."
+        "The Retro Pod has found a real following in Buckinghamshire, especially for weddings in rustic barns, because its wooden tripod, glowing LED frame and photo-strip prints give a classic look. The Magic Mirror is the full-length showpiece for country house weddings. For corporate launches and bigger receptions in Milton Keynes, the 360 Booth creates slow-motion video clips with music and overlays that guests share straight away; we confirm its space and power needs with your venue at quote stage. The LCD SlimPod is the value option that fits almost anywhere."
       ],
       "list": [
-        "Retro Pod: photo-strip prints, inbuilt printer, tidy footprint",
+        "Retro Pod: wooden tripod, LED frame, photo-strip prints",
         "Magic Mirror: full-length mirror for country house weddings",
         "360 Booth: slow-motion video for launches and large receptions",
         "LCD SlimPod: the affordable touchscreen option from £299"
@@ -50,7 +50,7 @@
   "popularBooths": [
     {
       "slug": "retro-pod",
-      "reason": "Rustic Chiltern barn weddings suit the photo-strip prints, and the inbuilt printer means minimal cabling across boarded floors."
+      "reason": "Rustic Chiltern barn weddings suit the wooden tripod and photo-strip prints, with a guest book for every copy."
     },
     {
       "slug": "magic-mirror",

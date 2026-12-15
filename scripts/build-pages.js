@@ -13,7 +13,7 @@
  *   data/site.json              business facts, nav, integrations
  *   data/booths.json            booth + event structural data (order, slugs, images)
  *   data/areas.json             area hierarchy (parent/children/neighbours)
- *   data/images.json            intrinsic image sizes (written by the image script)
+ *   data/images.json            intrinsic image sizes; optional smallSuffix/jpgSuffix (file naming) and alt
  *   data/redirects.json         legacy URL → new URL map (rendered into .htaccess)
  *   data/content/<type>/*.json  page copy (title, description, h1, sections, faqs…)
  *
@@ -32,7 +32,7 @@ const ROOT = path.resolve(__dirname, '..');
 const DATA = path.join(ROOT, 'data');
 const TEMPLATES = path.join(ROOT, 'templates');
 const CHECK_ONLY = process.argv.includes('--check');
-const ASSET_VERSION = '6';
+const ASSET_VERSION = '7';
 const TODAY = new Date().toISOString().slice(0, 10);
 
 /* ────────────────────────────────────────────────────────────────────────────
@@ -318,36 +318,61 @@ const pageCopy = (slug) => {
  * ──────────────────────────────────────────────────────────────────────────── */
 
 /**
+ * File URLs for a raster image. Legacy images are named `<name>.webp`, `<name>-opt.jpg` and
+ * `<name>-480.*`; newer ones declare `smallSuffix` / `jpgSuffix` in data/images.json.
+ */
+function imageFiles(imageName) {
+  const dim = images[imageName];
+  if (!dim) throw new Error(`No image dimensions for ${imageName} (add it to data/images.json)`);
+  const small = dim.smallSuffix === undefined ? '-480' : dim.smallSuffix;
+  const jpg = dim.jpgSuffix === undefined ? '-opt' : dim.jpgSuffix;
+  const base = `/images/${imageName}`;
+  return { dim, webp: `${base}.webp`, webpSmall: `${base}${small}.webp`, jpg: `${base}${jpg}.jpg`, jpgSmall: `${base}${small}.jpg` };
+}
+
+const isSvgImage = (imageName) => fs.existsSync(path.join(ROOT, 'images', `${imageName}.svg`));
+
+/** Root-relative URL of the JPEG (or SVG) used for og:image and schema.org image fields. */
+const imageShareUrl = (imageName) => (isSvgImage(imageName) ? `/images/${imageName}.svg` : imageFiles(imageName).jpg);
+
+/** Descriptive alt text from data/images.json, or the caller's generic fallback. */
+const imageAlt = (imageName, fallback) => (images[imageName] && images[imageName].alt) || fallback;
+
+/**
  * Responsive <picture> with WebP + JPEG fallback and intrinsic width/height.
- * `size` = 'large' (800px source) or 'small' (480px variant).
+ * Below-the-fold images are lazy by default; pass { lazy: false, fetchPriority: 'high' } for a hero.
  */
 function picture(imageName, alt, opts = {}) {
   const { lazy = true, className = '', sizes = '(max-width: 768px) 100vw, 50vw', fetchPriority = null } = opts;
-  const svgPath = path.join(ROOT, 'images', `${imageName}.svg`);
   const attrsCommon = `alt="${escapeHtml(alt)}"${className ? ` class="${className}"` : ''} decoding="async"${lazy ? ' loading="lazy"' : ''}${fetchPriority ? ` fetchpriority="${fetchPriority}"` : ''}`;
-  if (fs.existsSync(svgPath)) {
+  if (isSvgImage(imageName)) {
     return `<img src="/images/${imageName}.svg" width="800" height="800" ${attrsCommon}>`;
   }
-  const dim = images[imageName];
-  if (!dim) throw new Error(`No image dimensions for ${imageName} (run the image script)`);
-  const webp = `/images/${imageName}-480.webp ${dim.sw}w, /images/${imageName}.webp ${dim.w}w`;
-  const jpg = `/images/${imageName}-480.jpg ${dim.sw}w, /images/${imageName}-opt.jpg ${dim.w}w`;
+  const f = imageFiles(imageName);
+  const webp = `${f.webpSmall} ${f.dim.sw}w, ${f.webp} ${f.dim.w}w`;
+  const jpg = `${f.jpgSmall} ${f.dim.sw}w, ${f.jpg} ${f.dim.w}w`;
   return (
     `<picture>` +
     `<source type="image/webp" srcset="${webp}" sizes="${sizes}">` +
-    `<img src="/images/${imageName}-opt.jpg" srcset="${jpg}" sizes="${sizes}" width="${dim.w}" height="${dim.h}" ${attrsCommon}>` +
+    `<img src="${f.jpg}" srcset="${jpg}" sizes="${sizes}" width="${f.dim.w}" height="${f.dim.h}" ${attrsCommon}>` +
     `</picture>`
   );
 }
 
 function preloadFor(imageName) {
-  const dim = images[imageName];
-  if (!dim) return null;
+  if (!images[imageName]) return null;
+  const f = imageFiles(imageName);
   return {
-    src: `/images/${imageName}.webp`,
-    srcset: `/images/${imageName}-480.webp ${dim.sw}w, /images/${imageName}.webp ${dim.w}w`,
+    src: f.webp,
+    srcset: `${f.webpSmall} ${f.dim.sw}w, ${f.webp} ${f.dim.w}w`,
     sizes: '(max-width: 768px) 100vw, 50vw',
   };
+}
+
+/** <figure> with caption for an inline photo inside a prose section or gallery. */
+function figure(imageName, caption, opts = {}) {
+  const alt = imageAlt(imageName, caption);
+  return `<figure class="${opts.className || 'prose-figure'}">${picture(imageName, alt, { sizes: opts.sizes || '(max-width: 500px) 100vw, 460px' })}<figcaption>${escapeHtml(caption)}</figcaption></figure>`;
 }
 
 const boothGridCards = () =>
@@ -357,7 +382,7 @@ const boothGridCards = () =>
     tagline: b.tagline,
     badge: b.badge,
     priceFrom: b.priceFrom,
-    picture: picture(b.image, `${b.name} photo booth`, { className: 'booth-img', sizes: '(max-width: 768px) 100vw, 33vw' }),
+    picture: picture(b.image, imageAlt(b.image, `${b.name} photo booth`), { className: 'booth-img', sizes: '(max-width: 768px) 100vw, 33vw' }),
   }));
 
 const popularCards = (list) =>
@@ -369,7 +394,7 @@ const popularCards = (list) =>
       name: b.name,
       reason: p.reason,
       priceFrom: b.priceFrom,
-      picture: picture(b.image, `${b.name} photo booth`, { className: 'booth-img', sizes: '(max-width: 768px) 100vw, 25vw' }),
+      picture: picture(b.image, imageAlt(b.image, `${b.name} photo booth`), { className: 'booth-img', sizes: '(max-width: 768px) 100vw, 25vw' }),
     };
   });
 
@@ -474,7 +499,7 @@ function serviceNode(booth) {
     description: booth.metaDescription,
     provider: { '@id': BUSINESS_ID },
     areaServed: areas.map((a) => ({ '@type': a.type === 'town' ? 'City' : 'AdministrativeArea', name: a.name })),
-    image: `${site.url}/images/${booth.image}${fs.existsSync(path.join(ROOT, 'images', `${booth.image}.svg`)) ? '.svg' : '-opt.jpg'}`,
+    image: `${site.url}${imageShareUrl(booth.image)}`,
     offers: {
       '@type': 'Offer',
       priceCurrency: 'GBP',
@@ -509,7 +534,7 @@ function articleNode(post, canonical) {
     author: { '@id': BUSINESS_ID },
     publisher: { '@id': BUSINESS_ID },
     mainEntityOfPage: { '@id': `${canonical}#webpage` },
-    image: `${site.url}/images/${post.image}-opt.jpg`,
+    image: `${site.url}${imageShareUrl(post.image)}`,
   };
 }
 
@@ -556,7 +581,7 @@ function assemble(page) {
     metaDescription: page.metaDescription,
     h1: page.h1,
     intro: page.intro,
-    sections: page.sections || [],
+    sections: (page.sections || []).map((s) => (s.figure ? { ...s, figureHtml: figure(s.figure.image, s.figure.caption) } : s)),
     faqs: page.faqs || [],
     breadcrumbs,
     canonical,
@@ -624,7 +649,7 @@ for (const booth of booths) {
     sections: booth.sections,
     faqs: booth.faqs,
     preselectBooth: booth.formValue,
-    ogImage: fs.existsSync(path.join(ROOT, 'images', `${booth.image}.svg`)) ? null : `/images/${booth.image}-opt.jpg`,
+    ogImage: isSvgImage(booth.image) ? null : imageShareUrl(booth.image),
     ogImageDims: images[booth.image] ? { w: images[booth.image].w, h: images[booth.image].h } : null,
     preloadImage: preloadFor(booth.image),
     breadcrumbs: [HOME_CRUMB, { name: 'Booths', href: '/booths/' }, { name: booth.name, href: booth.href }],
@@ -642,7 +667,9 @@ for (const booth of booths) {
       badge: booth.badge,
       eyebrow: 'Photo booth hire',
       heroSpecs: [booth.specs['Guests per shot'] ? `${booth.specs['Guests per shot']} per shot` : null, booth.specs['Floor space'] ? `Floor space ${booth.specs['Floor space']}` : null, booth.specs.Power || null].filter(Boolean),
-      heroImage: picture(booth.image, `${booth.name} photo booth hire`, { lazy: false, className: 'bd-hero-img', fetchPriority: 'high' }),
+      heroImage: picture(booth.image, imageAlt(booth.image, `${booth.name} photo booth hire`), { lazy: false, className: 'bd-hero-img', fetchPriority: 'high' }),
+      heroCaption: booth.heroCaption || '',
+      gallery: booth.gallery ? { ...booth.gallery, figures: booth.gallery.images.map((g) => figure(g.image, g.caption, { className: 'event-gallery-item reveal', sizes: '(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw' })) } : null,
       included: booth.included,
       specList,
       customisation: booth.customisation,
@@ -668,7 +695,7 @@ for (const event of events) {
     sections: event.sections,
     faqs: event.faqs,
     preselectEvent: { 'wedding-photo-booth-hire': 'Wedding', 'asian-wedding-photo-booth-hire': 'Asian Wedding', 'corporate-photo-booth-hire': 'Corporate Event', 'prom-photo-booth-hire': 'Prom / School Event', 'birthday-party-photo-booth-hire': 'Birthday Party' }[event.slug],
-    ogImage: `/images/${event.image}-opt.jpg`,
+    ogImage: imageShareUrl(event.image),
     ogImageDims: { w: images[event.image].w, h: images[event.image].h },
     preloadImage: preloadFor(event.image),
     breadcrumbs: [HOME_CRUMB, { name: 'Events', href: '/events/' }, { name: event.name, href: event.href }],
@@ -691,7 +718,8 @@ for (const event of events) {
 }
 
 /* Area pages */
-const AREA_HERO_IMAGES = ['booth-magic', 'booth-selfie', 'booth-slimpod', 'booth-party', 'booth-retro'];
+const RETRO_EVENT_PHOTO = 'vintage-retro-pod-event-setup-1';
+const AREA_HERO_IMAGES = ['booth-magic', 'booth-selfie', 'booth-slimpod', 'booth-party', RETRO_EVENT_PHOTO];
 areas.forEach((area, index) => {
   const parent = area.parent ? areaBySlug.get(area.parent) : null;
   const children = area.children.map((s) => areaBySlug.get(s));
@@ -726,7 +754,7 @@ areas.forEach((area, index) => {
     primaryKeyword: area.primaryKeyword,
     sections: area.sections,
     faqs: area.faqs,
-    ogImage: `/images/${heroImage}-opt.jpg`,
+    ogImage: imageShareUrl(heroImage),
     ogImageDims: { w: images[heroImage].w, h: images[heroImage].h },
     preloadImage: preloadFor(heroImage),
     breadcrumbs: crumbs,
@@ -740,7 +768,7 @@ areas.forEach((area, index) => {
     model: {
       name: area.name,
       eyebrow: parent ? `Photo booth hire ${parent.name}` : 'Photo booth hire',
-      heroImage: picture(heroImage, `Photo booth hire in ${area.name}`, { lazy: false, className: 'bd-hero-img', fetchPriority: 'high' }),
+      heroImage: picture(heroImage, imageAlt(heroImage, `Photo booth hire in ${area.name}`), { lazy: false, className: 'bd-hero-img', fetchPriority: 'high' }),
       popularBoothCards: popularCards(area.popularBooths),
     },
   });
@@ -769,7 +797,7 @@ function simplePage({ slug, url, outFile, template = 'page', crumbName, eyebrow,
     model: {
       name: copy.h1,
       eyebrow,
-      heroImage: picture(heroImage, copy.h1, { lazy: false, className: 'bd-hero-img', fetchPriority: 'high' }),
+      heroImage: picture(heroImage, imageAlt(heroImage, copy.h1), { lazy: false, className: 'bd-hero-img', fetchPriority: 'high' }),
       showReviews: true,
       ...model,
     },
@@ -811,7 +839,7 @@ simplePage({
 });
 
 simplePage({
-  slug: 'faq', url: '/faq', outFile: 'faq.html', crumbName: 'FAQ', eyebrow: 'Help & advice', heroImage: 'booth-retro',
+  slug: 'faq', url: '/faq', outFile: 'faq.html', crumbName: 'FAQ', eyebrow: 'Help & advice', heroImage: RETRO_EVENT_PHOTO,
   model: { showBoothGrid: true },
   linkGroups: [{ title: 'Our booths', links: allBoothLinks() }, { title: 'Photo booths by event', links: allEventLinks() }],
   extras: { faqHeading: 'Photo Booth Hire: Your Questions Answered' },
@@ -826,7 +854,7 @@ simplePage({
 
 /* Privacy policy (hand-written copy, generic page template) */
 simplePage({
-  slug: 'privacy-policy', url: '/privacy-policy', outFile: 'privacy-policy.html', crumbName: 'Privacy Policy', eyebrow: 'Legal', heroImage: 'booth-retro',
+  slug: 'privacy-policy', url: '/privacy-policy', outFile: 'privacy-policy.html', crumbName: 'Privacy Policy', eyebrow: 'Legal', heroImage: RETRO_EVENT_PHOTO,
   model: { showBoothGrid: false, showReviews: false },
   extras: { sitemapPriority: '0.2' },
 });
@@ -849,7 +877,7 @@ for (const post of posts) {
     sections: post.sections,
     faqs: post.faqs,
     ogType: 'article',
-    ogImage: `/images/${post.image}-opt.jpg`,
+    ogImage: imageShareUrl(post.image),
     ogImageDims: { w: images[post.image].w, h: images[post.image].h },
     preloadImage: preloadFor(post.image),
     breadcrumbs: [HOME_CRUMB, { name: 'Blog', href: '/blog/' }, { name: post.h1, href: post.href }],
@@ -957,7 +985,7 @@ assemble({
   faqs: [],
   noindex: true,
   breadcrumbs: [HOME_CRUMB, { name: 'Page not found', href: '/404' }],
-  model: { name: 'Page not found', eyebrow: 'Error 404', heroImage: picture('booth-retro', 'Boothdrop Entertainment photo booth', { lazy: false, className: 'bd-hero-img' }), showBoothGrid: true, showReviews: false },
+  model: { name: 'Page not found', eyebrow: 'Error 404', heroImage: picture(RETRO_EVENT_PHOTO, imageAlt(RETRO_EVENT_PHOTO, 'Boothdrop Entertainment photo booth'), { lazy: false, className: 'bd-hero-img', fetchPriority: 'high' }), showBoothGrid: true, showReviews: false },
   linkGroups: [{ title: 'Our booths', links: allBoothLinks() }, { title: 'Events', links: allEventLinks() }, { title: 'Areas', links: [{ href: '/areas/', name: 'All areas we cover' }] }],
 });
 

@@ -5,7 +5,7 @@
     { "slug": "magic-mirror",      "urlSlug": "magic-mirror-hire",           "image": "booth-magic",      "formValue": "Magic Mirror" },
     { "slug": "360-booth",         "urlSlug": "360-photo-booth-hire",        "image": "booth-360",        "formValue": "360 Booth", "imageTodo": "TODO: client to supply a 360 Booth photo (placeholder graphic in use)" },
     { "slug": "selfie-mirror-pod", "urlSlug": "selfie-mirror-pod-hire",      "image": "booth-selfie",     "formValue": "Selfie Mirror Pod" },
-    { "slug": "retro-pod",         "urlSlug": "retro-pod-hire",              "image": "booth-retro",      "formValue": "Retro Pod" },
+    { "slug": "retro-pod",         "urlSlug": "retro-pod-hire",              "image": "vintage-retro-pod-christmas-party",      "formValue": "Retro Pod" },
     { "slug": "party-booth",       "urlSlug": "party-booth-hire",            "image": "booth-party",      "formValue": "Party Booth" },
     { "slug": "inflatable-booth",  "urlSlug": "inflatable-photo-booth-hire", "image": "booth-inflatable", "formValue": "Inflatable Booth", "imageTodo": "TODO: client to supply a higher-resolution Inflatable Booth photo (current source is 280×280px)" },
     { "slug": "gif-booth",         "urlSlug": "gif-booth-hire",              "image": "booth-gif",        "formValue": "GIF Booth" }

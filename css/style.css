@@ -1992,3 +1992,18 @@ a.service-card { display: block; }
   .pricing-card { grid-template-columns: 1fr; padding: 1.5rem; }
   .bd-hero { padding-top: 90px; }
 }
+
+/* Photo captions: hero label, inline prose figures and the booth event gallery */
+.bd-hero-caption { position: absolute; left: 0; right: 0; bottom: 0; margin: 0; padding: 1.5rem 1rem 0.6rem; background: linear-gradient(to top, rgba(10,10,15,0.85), rgba(10,10,15,0)); color: var(--light-2); font-size: 0.78rem; letter-spacing: 0.02em; text-align: center; }
+.prose-figure { margin: 1.5rem 0; }
+.prose-figure picture, .event-gallery-item picture { display: block; }
+.prose-figure img { width: 100%; max-width: 460px; height: auto; border-radius: var(--radius); border: 1px solid rgba(201,168,76,0.2); background: var(--dark-3); }
+.prose-figure figcaption, .event-gallery-item figcaption { color: var(--text-muted); font-size: 0.88rem; line-height: 1.5; margin-top: 0.6rem; }
+.event-gallery { background: var(--dark-2); }
+.event-gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.event-gallery-item { margin: 0; }
+.event-gallery-item img { width: 100%; height: auto; aspect-ratio: 3/4; object-fit: cover; border-radius: var(--radius); border: 1px solid rgba(201,168,76,0.15); background: var(--dark-3); display: block; }
+/* A captioned hero shows a whole product photo, so keep it tall on small screens instead of the 16:9 crop */
+@media (max-width: 900px) { .bd-hero-img-wrap--captioned { aspect-ratio: 4/5; max-height: 460px; max-width: 420px; margin-inline: auto; width: 100%; } }
+@media (max-width: 1000px) { .event-gallery-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .event-gallery-grid { grid-template-columns: 1fr; } }
