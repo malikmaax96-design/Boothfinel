@@ -12,7 +12,7 @@
               <h3>{{name}}</h3>
               <p>{{tagline}}</p>
               <span class="booth-tag">{{badge}}</span>
-              <span class="booth-more-info">From &pound;{{priceFrom}}</span>
+              <span class="booth-more-info">{{#if priceFrom}}From &pound;{{priceFrom}}{{else}}Get a quote{{/if}}</span>
             </div>
           </a>
           {{/each}}

@@ -1,10 +1,10 @@
 {
   "slug": "milton-keynes",
   "title": "Photo Booth Hire Milton Keynes | Boothdrop Entertainment",
-  "metaDescription": "Milton Keynes photo booth hire for corporate events, weddings, proms and birthdays, from Central MK to Newport Pagnell. From £299. Get a free quote.",
+  "metaDescription": "Milton Keynes photo booth hire for corporate events, weddings, proms and birthdays, from Central MK to Newport Pagnell. Get a free quote today.",
   "h1": "Milton Keynes Photo Booth Hire",
   "primaryKeyword": "photo booth hire Milton Keynes",
-  "intro": "Milton Keynes is one of the easiest places we work in: wide grid roads, modern venues and parking almost everywhere. Boothdrop Entertainment brings photo booths to corporate events, weddings, proms and birthday parties across the city and the older towns around it, with packages from £299 and an attendant at every booking.",
+  "intro": "Milton Keynes is one of the easiest places we work in: wide grid roads, modern venues and parking almost everywhere. Boothdrop Entertainment brings photo booths to corporate events, weddings, proms and birthday parties across the city and the older towns around it, with an attendant at every booking.",
   "sections": [
     {
       "heading": "Simple to reach, simple to set up",
@@ -17,7 +17,7 @@
       "heading": "A city built for corporate events",
       "paragraphs": [
         "Many national and international companies have offices in Milton Keynes, and a large share of our bookings here are work events: conferences, awards nights, staff parties, product launches and exhibition stands. A photo booth gives delegates something to do in the breaks and gives your brand a place on every photo they share.",
-        "The GIF Booth is the usual choice when you want content for social media, because everything is digital and arrives on the guest's phone straight away. For an awards dinner the Magic Mirror has more presence in a ballroom. The 360 Booth, where a camera arm circles guests on a platform to make a slow-motion video, is a strong draw at a launch."
+        "The GIF Booth is the usual choice when you want content for social media, because everything is digital and arrives on the guest's phone straight away. For an awards dinner the Magic Mirror has more presence in a ballroom."
       ]
     },
     {
@@ -42,7 +42,7 @@
     {
       "heading": "Costs and booking",
       "paragraphs": [
-        "Our prices start at £299. You pay an £80 deposit to reserve the date and settle the balance one month before the event. Companies can pay by invoice, and we will quote your purchase order number if you have one. Every hire includes an attendant, props, unlimited sessions, a custom template and public liability insurance, which most Milton Keynes venues ask to see."
+        "Our prices are quoted individually. You pay an £80 deposit to reserve the date and settle the balance one month before the event. Companies can pay by invoice, and we will quote your purchase order number if you have one. Every hire includes an attendant, props, unlimited sessions, a custom template and public liability insurance, which most Milton Keynes venues ask to see."
       ]
     }
   ],
@@ -52,15 +52,11 @@
       "reason": "Conferences and launches in Central Milton Keynes want branded digital content that is shared straight away."
     },
     {
-      "slug": "360-booth",
-      "reason": "Slow-motion video on a platform draws a crowd at product launches and big birthday parties."
-    },
-    {
       "slug": "magic-mirror",
       "reason": "Hotel ballrooms in the city give the full-length mirror the space it deserves at awards nights and weddings."
     },
     {
-      "slug": "retro-pod",
+      "slug": "vintage-retro-pod",
       "reason": "Fits the coaching inns and village halls of Stony Stratford, Newport Pagnell and Olney."
     }
   ],

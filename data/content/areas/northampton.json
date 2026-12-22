@@ -1,16 +1,16 @@
 {
   "slug": "northampton",
   "title": "Photo Booth Hire Northampton | Boothdrop Entertainment",
-  "metaDescription": "Photo booth hire in Northampton for barn and village hall weddings, proms and corporate parties. Attendant and unlimited prints from £299. Get a quote.",
+  "metaDescription": "Photo booth hire in Northampton for barn and village hall weddings, proms and corporate parties. Attendant and unlimited prints. Get a quote.",
   "h1": "Photo Booth Hire Northampton and the Surrounding Villages",
   "primaryKeyword": "photo booth hire Northampton",
-  "intro": "Northampton weddings have a habit of ending up in a converted barn or a village hall a few miles out of town, and our team is used to both. From the town centre to Brackmills and out to Towcester and Daventry, we bring the booth, the attendant and the props, build it in under an hour and keep the prints flowing all night. Packages from £299.",
+  "intro": "Northampton weddings have a habit of ending up in a converted barn or a village hall a few miles out of town, and our team is used to both. From the town centre to Brackmills and out to Towcester and Daventry, we bring the booth, the attendant and the props, build it in under an hour and keep the prints flowing all night. Every package is quoted individually.",
   "sections": [
     {
       "heading": "Which booths Northampton bookings favour",
       "paragraphs": [
         "The Inflatable Booth is a crowd-pleaser in Northampton, where many weddings and large Asian celebrations take place in big banqueting rooms with ceiling height to spare. Its LED glow can be matched to the colour scheme, it holds up to ten people and it becomes a focal point in its own right. It needs a four-metre square and two sockets, so it suits venues with room to breathe.",
-        "For barns and village halls the Magic Mirror remains the wedding favourite, and the LCD SlimPod does the work at birthdays and smaller parties where budget and floor space are both tight. The 360 Booth has grown fast for proms and milestone birthdays; because the platform and rotating arm need clear space, we confirm the exact requirements with your venue at quote stage."
+        "For barns and village halls the Magic Mirror remains the wedding favourite, and the LCD SlimPod does the work at birthdays and smaller parties where budget and floor space are both tight."
       ]
     },
     {
@@ -48,15 +48,23 @@
     {
       "heading": "Pricing and what every booking includes",
       "paragraphs": [
-        "Hire starts at £299. An £80 deposit books the date and the balance is due one month before your event. Each package comes with a professional attendant, unlimited sessions, props, a personalised print or overlay template with text and logo, guest book on print booths, digital copies with email and social sharing, LED lighting and public liability insurance. Ask about green screen if you want a themed backdrop. Our reviews are rated 5 stars on Trustpilot."
+        "Hire is quoted individually. An £80 deposit books the date and the balance is due one month before your event. Each package comes with a professional attendant, unlimited sessions, props, a personalised print or overlay template with text and logo, guest book on print booths, digital copies with email and social sharing, LED lighting and public liability insurance. Ask about green screen if you want a themed backdrop. Our reviews are rated 5 stars on Trustpilot."
       ]
     }
   ],
   "popularBooths": [
-    { "slug": "inflatable-booth", "reason": "Large banqueting rooms and hotel suites around the town have the ceiling height for a glowing showpiece that holds ten guests." },
-    { "slug": "magic-mirror", "reason": "Barn and village hall weddings in the surrounding villages still ask for the classic mirror more than anything else." },
-    { "slug": "lcd-slimpod", "reason": "The affordable all-rounder for birthdays in community centres and Christmas parties at Brackmills." },
-    { "slug": "360-booth", "reason": "Proms and milestone birthdays at hotels and golf clubs want slow-motion video to share on the night." }
+    {
+      "slug": "inflatable-booth",
+      "reason": "Large banqueting rooms and hotel suites around the town have the ceiling height for a glowing showpiece that holds ten guests."
+    },
+    {
+      "slug": "magic-mirror",
+      "reason": "Barn and village hall weddings in the surrounding villages still ask for the classic mirror more than anything else."
+    },
+    {
+      "slug": "lcd-slimpod",
+      "reason": "The affordable all-rounder for birthdays in community centres and Christmas parties at Brackmills."
+    }
   ],
   "faqs": [
     {
@@ -80,5 +88,5 @@
       "a": "Yes. Sessions are unlimited during the hire, the attendant keeps the queue moving and the mirror and inflatable booths take eight to ten people per shot. For very large Asian weddings we suggest a longer hire window so everyone who wants a photo gets one."
     }
   ],
-  "todos": ["TODO: client to supply 360 Booth dimensions/space/power"]
+  "todos": []
 }

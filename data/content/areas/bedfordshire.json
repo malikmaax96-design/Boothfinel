@@ -1,10 +1,10 @@
 {
   "slug": "bedfordshire",
   "title": "Photo Booth Hire Bedfordshire | Boothdrop Entertainment",
-  "metaDescription": "Photo booth hire in Bedfordshire for weddings, Asian weddings and corporate events in Bedford, Luton, Dunstable and beyond. From £299. Call 07368 631 516.",
+  "metaDescription": "Photo booth hire in Bedfordshire for weddings, Asian weddings and corporate events in Bedford, Luton, Dunstable and beyond. Call 07368 631 516.",
   "h1": "Bedfordshire Photo Booth Hire for Weddings, Parties and Corporate Events",
   "primaryKeyword": "photo booth hire Bedfordshire",
-  "intro": "From riverside venues in Bedford to the banqueting suites of Luton, Boothdrop Entertainment supplies mobile photo booth hire throughout Bedfordshire. Packages start at £299 and always include a professional attendant, free delivery and setup, unlimited sessions, props and a personalised print design.",
+  "intro": "From riverside venues in Bedford to the banqueting suites of Luton, Boothdrop Entertainment supplies mobile photo booth hire throughout Bedfordshire. Packages are quoted individually and always include a professional attendant, free delivery and setup, unlimited sessions, props and a personalised print design.",
   "sections": [
     {
       "heading": "Serving Bedford, Luton, Dunstable and the whole county",
@@ -49,10 +49,22 @@
     }
   ],
   "popularBooths": [
-    { "slug": "inflatable-booth", "reason": "Luton and Dunstable banqueting suites host large South Asian weddings, and the glowing enclosure takes ten guests at a time with a colour matched to the decor." },
-    { "slug": "magic-mirror", "reason": "Country house hotels and barns around Bedford and Ampthill have the floor space for a full-length mirror with prints for everyone in the shot." },
-    { "slug": "selfie-mirror-pod", "reason": "A strong middle option for weddings of 100 to 150 in village halls and riverside venues, with DSLR quality on a slim footprint." },
-    { "slug": "lcd-slimpod", "reason": "Birthday parties, proms and office Christmas dos across the county want an affordable pod that runs from one socket." }
+    {
+      "slug": "inflatable-booth",
+      "reason": "Luton and Dunstable banqueting suites host large South Asian weddings, and the glowing enclosure takes ten guests at a time with a colour matched to the decor."
+    },
+    {
+      "slug": "magic-mirror",
+      "reason": "Country house hotels and barns around Bedford and Ampthill have the floor space for a full-length mirror with prints for everyone in the shot."
+    },
+    {
+      "slug": "selfie-mirror-pod",
+      "reason": "A strong middle option for weddings of 100 to 150 in village halls and riverside venues, with DSLR quality on a slim footprint."
+    },
+    {
+      "slug": "lcd-slimpod",
+      "reason": "Birthday parties, proms and office Christmas dos across the county want an affordable pod that runs from one socket."
+    }
   ],
   "faqs": [
     {

@@ -4,12 +4,12 @@
   "metaDescription": "Photo booths for riverside weddings and parties in Richmond, Kingston, Wimbledon, Putney and Battersea. Attendant and prints included. Get a free quote.",
   "h1": "Photo Booth Hire in South West London",
   "primaryKeyword": "photo booth hire South West London",
-  "intro": "South West London does celebrations with a riverside backdrop: hotels and pubs on the Thames at Richmond and Kingston, rowing clubs at Putney, Georgian houses in Twickenham and halls around Wimbledon. Boothdrop Entertainment brings the booth, the attendant and the props, with free setup and unlimited sessions from £299.",
+  "intro": "South West London does celebrations with a riverside backdrop: hotels and pubs on the Thames at Richmond and Kingston, rowing clubs at Putney, Georgian houses in Twickenham and halls around Wimbledon. Boothdrop Entertainment brings the booth, the attendant and the props, with free setup and unlimited sessions.",
   "sections": [
     {
       "heading": "Booths with the looks for a riverside wedding",
       "paragraphs": [
-        "Couples marrying in the south west tend to choose venues with a bit of history, and they want a booth that will not jar with a panelled room or a candlelit marquee. The Retro Pod answers that brief well: an open-air pod on a wooden tripod with a glowing LED frame, classic photo-strip prints and a guest book for messages. The Selfie Mirror Pod is another compact, elegant option, a half-mirror screen on a slim stand that fits in 2m by 2m and prints for each guest.",
+        "Couples marrying in the south west tend to choose venues with a bit of history, and they want a booth that will not jar with a panelled room or a candlelit marquee. The Retro Pod answers that brief well: a slim open-air pod with a DSLR camera, classic photo-strip prints and an inbuilt printer that keeps the cables out of sight. The Selfie Mirror Pod is another compact, elegant option, a half-mirror screen on a slim stand that fits in 2m by 2m and prints for each guest.",
         "Where the room is generous, the Magic Mirror remains the wedding favourite across Richmond, Kingston and Wimbledon, with full-length animations and games and a guest book kept by the attendant. All three come with a print template carrying your names and date, digital copies and social sharing."
       ]
     },
@@ -50,16 +50,40 @@
     }
   ],
   "popularBooths": [
-    { "slug": "retro-pod", "reason": "Panelled rooms and candlelit marquees along the Thames suit a slim pod with classic strip prints and no trailing cables." },
-    { "slug": "selfie-mirror-pod", "reason": "A compact mirror with a DSLR camera gives Richmond and Kingston hotel weddings an elegant option in 2m by 2m." },
-    { "slug": "magic-mirror", "reason": "Larger Georgian houses and riverside hotels have the space for the full-length wedding favourite and its guest book." }
+    {
+      "slug": "retro-pod",
+      "reason": "Panelled rooms and candlelit marquees along the Thames suit a slim pod with classic strip prints and no trailing cables."
+    },
+    {
+      "slug": "selfie-mirror-pod",
+      "reason": "A compact mirror with a DSLR camera gives Richmond and Kingston hotel weddings an elegant option in 2m by 2m."
+    },
+    {
+      "slug": "magic-mirror",
+      "reason": "Larger Georgian houses and riverside hotels have the space for the full-length wedding favourite and its guest book."
+    }
   ],
   "faqs": [
-    { "q": "Where will you park at a riverside pub in Richmond or Putney?", "a": "Riverside pubs often have a short unloading spot and nothing more, so we unload there, move the kit in on trolleys and park the van nearby. Hotels and sports clubs have car parks. Send any delivery instructions the venue gives you and we will follow them to the letter." },
-    { "q": "The reception is on the first floor of a Georgian house with no lift. Which booth should we pick?", "a": "One of the slim pods: the Retro Pod, Selfie Mirror Pod, LCD SlimPod and GIF Booth are all carried up stairs. The Magic Mirror, Party Booth and Inflatable Booth need a lift or a ground-floor room, so for a first-floor reception without a lift, choose from the slim options." },
-    { "q": "Is there a travel charge for Hampton, Teddington or the Surrey edge?", "a": "No. Delivery, setup and pack-down are included across South West London and over the border into Surrey. If a travel contribution ever applies to a far-flung venue, it is shown on the quote up front, and the Surrey edge is well inside our normal range." },
-    { "q": "Can you set up in a marquee by the river?", "a": "Yes. We need a solid, level floor, a standard socket within reach of an extension lead and cover from the weather, which a marquee provides. Flag any uneven ground or a long cable run and we will advise on the best booth for the setup." },
-    { "q": "Our venue wants a copy of your public liability insurance. Can you send it?", "a": "Certainly. We are fully insured and send the certificate to venues, planners and clubs on request. Listed houses and rowing clubs in the area often ask for it alongside their supplier guidelines, so request it when you book and we will email it straight over." }
+    {
+      "q": "Where will you park at a riverside pub in Richmond or Putney?",
+      "a": "Riverside pubs often have a short unloading spot and nothing more, so we unload there, move the kit in on trolleys and park the van nearby. Hotels and sports clubs have car parks. Send any delivery instructions the venue gives you and we will follow them to the letter."
+    },
+    {
+      "q": "The reception is on the first floor of a Georgian house with no lift. Which booth should we pick?",
+      "a": "One of the slim pods: the Retro Pod, Selfie Mirror Pod, LCD SlimPod and GIF Booth are all carried up stairs. The Magic Mirror, Party Booth and Inflatable Booth need a lift or a ground-floor room, so for a first-floor reception without a lift, choose from the slim options."
+    },
+    {
+      "q": "Is there a travel charge for Hampton, Teddington or the Surrey edge?",
+      "a": "No. Delivery, setup and pack-down are included across South West London and over the border into Surrey. If a travel contribution ever applies to a far-flung venue, it is shown on the quote up front, and the Surrey edge is well inside our normal range."
+    },
+    {
+      "q": "Can you set up in a marquee by the river?",
+      "a": "Yes. We need a solid, level floor, a standard socket within reach of an extension lead and cover from the weather, which a marquee provides. Flag any uneven ground or a long cable run and we will advise on the best booth for the setup."
+    },
+    {
+      "q": "Our venue wants a copy of your public liability insurance. Can you send it?",
+      "a": "Certainly. We are fully insured and send the certificate to venues, planners and clubs on request. Listed houses and rowing clubs in the area often ask for it alongside their supplier guidelines, so request it when you book and we will email it straight over."
+    }
   ],
   "todos": []
 }

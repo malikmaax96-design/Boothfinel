@@ -9,7 +9,7 @@
           <span class="badge">Unlimited sessions</span>
           <span class="badge">Professional attendant</span>
           <span class="badge">Fully insured</span>
-          <span class="badge">From &pound;{{site.priceFrom}}</span>
+          {{#if startingOffer}}<span class="badge">{{startingOffer.name}} from &pound;{{startingOffer.priceFrom}}</span>{{/if}}
         </div>
         <div class="hero-cta">
           <a href="/contact#quote" class="btn-primary">Get a Free Quote</a>
@@ -22,7 +22,7 @@
     <section class="stats-bar" aria-label="Key facts">
       <div class="stats-container">
         <div class="stat-item"><span class="stat-num">8</span><span class="stat-label">Booth Types</span></div>
-        <div class="stat-item"><span class="stat-num">&pound;{{site.priceFrom}}</span><span class="stat-label">Packages From</span></div>
+        {{#if startingOffer}}<div class="stat-item"><span class="stat-num">&pound;{{startingOffer.priceFrom}}</span><span class="stat-label">{{startingOffer.name}} From</span></div>{{else}}<div class="stat-item"><span class="stat-num">&pound;{{site.deposit}}</span><span class="stat-label">Deposit to Book</span></div>{{/if}}
         <div class="stat-item"><span class="stat-num">5&#9733;</span><span class="stat-label">Trustpilot Rated</span></div>
         <div class="stat-item"><span class="stat-num">Free</span><span class="stat-label">Delivery &amp; Setup</span></div>
       </div>

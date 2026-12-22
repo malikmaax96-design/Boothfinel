@@ -4,7 +4,7 @@
   "metaDescription": "Photo booths for Asian weddings, Heathrow hotel events and parties across West London, from Southall to Chiswick. Get a free quote or WhatsApp us.",
   "h1": "Photo Booth Hire in West London",
   "primaryKeyword": "photo booth hire West London",
-  "intro": "West London is home to the capital's biggest cluster of Asian wedding venues in Southall, Harrow and Wembley, the Heathrow hotel belt and the riverside districts of Chiswick, Hammersmith and Fulham, and Boothdrop Entertainment supplies photo booths to all of them. Attendant, free delivery and setup, unlimited sessions and a custom print template are included from £299.",
+  "intro": "West London is home to the capital's biggest cluster of Asian wedding venues in Southall, Harrow and Wembley, the Heathrow hotel belt and the riverside districts of Chiswick, Hammersmith and Fulham, and Boothdrop Entertainment supplies photo booths to all of them. Attendant, free delivery and setup, unlimited sessions and a custom print template are included.",
   "sections": [
     {
       "heading": "Asian weddings, Heathrow conferences and Fulham parties",
@@ -16,12 +16,11 @@
     {
       "heading": "Showpiece booths for big West London guest lists",
       "paragraphs": [
-        "The Inflatable Booth is the West London showpiece: a 2.5m LED-lit enclosure that fits ten guests, prints for every one of them and glows in a colour matched to the mandap or the decor. It needs 4m by 4m of floor and 3m of headroom, which the big banqueting halls of Southall and Wembley provide easily. The 360 Booth is the other big request for Asian receptions and Heathrow corporate events, with slow-motion video and instant sharing; we confirm its space and power needs for your venue at quote stage.",
+        "The Inflatable Booth is the West London showpiece: a 2.5m LED-lit enclosure that fits ten guests, prints for every one of them and glows in a colour matched to the mandap or the decor. It needs 4m by 4m of floor and 3m of headroom, which the big banqueting halls of Southall and Wembley provide easily.",
         "The Magic Mirror continues to be the all-round wedding favourite, and the Selfie Mirror Pod gives a mirror experience with a DSLR camera and prints for each guest in a compact 2m by 2m footprint, which suits hotel suites and the smaller function rooms of Chiswick and Fulham."
       ],
       "list": [
         "Inflatable Booth: ten guests per shot, glow matched to the theme",
-        "360 Booth: slow-motion video for receptions and brand events",
         "Magic Mirror: full-length interactive mirror, prints for all",
         "Selfie Mirror Pod: compact mirror for hotel suites and bars"
       ]
@@ -49,20 +48,44 @@
     }
   ],
   "popularBooths": [
-    { "slug": "inflatable-booth", "reason": "Banqueting halls in Southall, Harrow and Wembley have the floor space and headroom for a glowing enclosure that takes ten guests at a time." },
-    { "slug": "360-booth", "reason": "Asian receptions and Heathrow corporate events want slow-motion video with instant sharing for hundreds of guests." },
-    { "slug": "magic-mirror", "reason": "The full-length interactive mirror stays the all-round wedding favourite for hotel suites and halls across the west." },
-    { "slug": "selfie-mirror-pod", "reason": "Smaller function rooms in Chiswick and Fulham get a DSLR mirror experience in a 2m by 2m footprint." }
+    {
+      "slug": "inflatable-booth",
+      "reason": "Banqueting halls in Southall, Harrow and Wembley have the floor space and headroom for a glowing enclosure that takes ten guests at a time."
+    },
+    {
+      "slug": "magic-mirror",
+      "reason": "The full-length interactive mirror stays the all-round wedding favourite for hotel suites and halls across the west."
+    },
+    {
+      "slug": "selfie-mirror-pod",
+      "reason": "Smaller function rooms in Chiswick and Fulham get a DSLR mirror experience in a 2m by 2m footprint."
+    }
   ],
   "faqs": [
-    { "q": "Where do you unload at a Southall or Wembley banqueting hall?", "a": "Banqueting halls almost always have a car park or a service entrance, and we unload directly from there into the hall. If the venue has a specific supplier entrance or a time slot for deliveries, tell us and we will arrive within it with the kit on trolleys." },
-    { "q": "Our hotel function room is on the first floor. Do you need a lift?", "a": "For the Magic Mirror, Party Booth and Inflatable Booth, yes: they need a lift or a ground-floor room. The LCD SlimPod, GIF Booth, Retro Pod and Selfie Mirror Pod can be carried up stairs. Most hotels have a goods lift, which makes every booth an option." },
-    { "q": "Is there a travel charge for Heathrow hotels or Uxbridge?", "a": "No. Delivery, setup and pack-down are included across all of West London, Heathrow included. If a travel contribution ever applies to a far-flung venue, it is shown on the quote up front, and nothing is added afterwards." },
-    { "q": "Can the booth stay until 1am for a wedding reception?", "a": "Yes, as long as the venue permits suppliers on site at that hour. Asian receptions in the area often finish late and we quote the hire window to match your real finish time, with pack-down planned around the hall's closing rules." },
-    { "q": "Can prints be branded for a corporate event at a Heathrow hotel?", "a": "Yes. A custom print and overlay template with your text and logo is included with every booking, and digital copies can be delivered by email or QR for guests to share. Send your logo files and brand colours and we will produce a proof to approve." },
-    { "q": "Does the venue need your insurance certificate before you arrive?", "a": "Many Heathrow hotels and conference centres ask for it, along with a vehicle registration for the loading bay. We hold public liability insurance and send the certificate as soon as you request it, so pass on the venue contact and we will handle it." }
+    {
+      "q": "Where do you unload at a Southall or Wembley banqueting hall?",
+      "a": "Banqueting halls almost always have a car park or a service entrance, and we unload directly from there into the hall. If the venue has a specific supplier entrance or a time slot for deliveries, tell us and we will arrive within it with the kit on trolleys."
+    },
+    {
+      "q": "Our hotel function room is on the first floor. Do you need a lift?",
+      "a": "For the Magic Mirror, Party Booth and Inflatable Booth, yes: they need a lift or a ground-floor room. The LCD SlimPod, GIF Booth, Retro Pod and Selfie Mirror Pod can be carried up stairs. Most hotels have a goods lift, which makes every booth an option."
+    },
+    {
+      "q": "Is there a travel charge for Heathrow hotels or Uxbridge?",
+      "a": "No. Delivery, setup and pack-down are included across all of West London, Heathrow included. If a travel contribution ever applies to a far-flung venue, it is shown on the quote up front, and nothing is added afterwards."
+    },
+    {
+      "q": "Can the booth stay until 1am for a wedding reception?",
+      "a": "Yes, as long as the venue permits suppliers on site at that hour. Asian receptions in the area often finish late and we quote the hire window to match your real finish time, with pack-down planned around the hall's closing rules."
+    },
+    {
+      "q": "Can prints be branded for a corporate event at a Heathrow hotel?",
+      "a": "Yes. A custom print and overlay template with your text and logo is included with every booking, and digital copies can be delivered by email or QR for guests to share. Send your logo files and brand colours and we will produce a proof to approve."
+    },
+    {
+      "q": "Does the venue need your insurance certificate before you arrive?",
+      "a": "Many Heathrow hotels and conference centres ask for it, along with a vehicle registration for the loading bay. We hold public liability insurance and send the certificate as soon as you request it, so pass on the venue contact and we will handle it."
+    }
   ],
-  "todos": [
-    "TODO: client to supply 360 Booth dimensions/space/power"
-  ]
+  "todos": []
 }

@@ -1,10 +1,10 @@
 {
   "slug": "kent",
   "title": "Photo Booth Hire Kent | Boothdrop Entertainment",
-  "metaDescription": "Photo booth hire across Kent, from Maidstone and Canterbury to the coast. Eight booths, attendant and setup included, from £299. Get a free quote today.",
+  "metaDescription": "Photo booth hire across Kent, from Maidstone and Canterbury to the coast. Eight booths, attendant and setup included. Get a free quote today.",
   "h1": "Photo Booth Hire across Kent",
   "primaryKeyword": "photo booth hire Kent",
-  "intro": "Boothdrop Entertainment provides photo booth hire across Kent, taking in the Medway towns, the Kent Downs, the Weald and the coast from Whitstable round to Folkestone. Choose from eight booths, with packages from £299 that include an attendant, delivery and setup, unlimited sessions and a personalised print design.",
+  "intro": "Boothdrop Entertainment provides photo booth hire across Kent, taking in the Medway towns, the Kent Downs, the Weald and the coast from Whitstable round to Folkestone. Choose from eight booths, each with an attendant, delivery and setup, unlimited sessions and a personalised print design.",
   "sections": [
     {
       "heading": "Oast houses, castles and seaside rooms",
@@ -30,11 +30,11 @@
     {
       "heading": "Booths our Kent customers favour",
       "paragraphs": [
-        "The Retro Pod is a natural match for an oast house or hop barn: its wooden tripod looks at home beside old timber, and the classic strip prints suit a rustic colour palette. The Magic Mirror remains the most popular choice for larger country house weddings and castle receptions, where its full-length frame and animations earn their place.",
+        "The Retro Pod is a natural match for an oast house or hop barn: its inbuilt printer means almost no visible cables, the footprint is only 1.5 metres square and the classic strip prints suit a rustic colour palette. The Magic Mirror remains the most popular choice for larger country house weddings and castle receptions, where its full-length frame and animations earn their place.",
         "For seafront venues and big celebrations the Inflatable Booth, lit in a colour chosen to match the theme, draws a crowd and holds up to ten people at a time. The LCD SlimPod is the budget-friendly all-rounder for village hall parties and corporate Christmas dos, with prints, GIFs and smart background removal built in."
       ],
       "list": [
-        "Retro Pod for oast houses and barns with a vintage look",
+        "Retro Pod for oast houses and barns with tidy cabling",
         "Magic Mirror for castle and country house weddings",
         "Inflatable Booth for seafront parties and large guest lists",
         "LCD SlimPod for village halls and tighter budgets"
@@ -49,10 +49,22 @@
     }
   ],
   "popularBooths": [
-    { "slug": "retro-pod", "reason": "Oast houses and hop barns dominate Kent weddings, and the wooden tripod and classic strip prints suit their timber interiors." },
-    { "slug": "magic-mirror", "reason": "Castle and Kent Downs country house receptions call for a statement piece, and the full-length interactive mirror delivers one." },
-    { "slug": "inflatable-booth", "reason": "Seafront parties in Margate, Whitstable and Folkestone love a glowing showpiece that fits up to ten friends at once." },
-    { "slug": "lcd-slimpod", "reason": "The slim, affordable choice for village hall birthdays across the Weald and corporate Christmas parties in the Medway towns." }
+    {
+      "slug": "retro-pod",
+      "reason": "Oast houses and hop barns dominate Kent weddings, and the inbuilt printer, tidy cabling and classic strip prints suit their timber interiors."
+    },
+    {
+      "slug": "magic-mirror",
+      "reason": "Castle and Kent Downs country house receptions call for a statement piece, and the full-length interactive mirror delivers one."
+    },
+    {
+      "slug": "inflatable-booth",
+      "reason": "Seafront parties in Margate, Whitstable and Folkestone love a glowing showpiece that fits up to ten friends at once."
+    },
+    {
+      "slug": "lcd-slimpod",
+      "reason": "The slim, affordable choice for village hall birthdays across the Weald and corporate Christmas parties in the Medway towns."
+    }
   ],
   "faqs": [
     {

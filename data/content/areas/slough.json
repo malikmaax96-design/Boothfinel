@@ -4,7 +4,7 @@
   "metaDescription": "Photo booth hire in Slough for large Asian weddings, banqueting suites, hotel parties and corporate events. Enclosed booth options. Get a free quote.",
   "h1": "Photo Booth Hire Slough for Weddings, Parties and Corporate Events",
   "primaryKeyword": "photo booth hire Slough",
-  "intro": "Slough hosts some of the biggest weddings in the Thames Valley, with banqueting suites that seat several hundred guests, alongside Heathrow-area hotel conferences and family parties in Langley, Cippenham and Burnham. Our team brings the booth, attendant and props and handles the build, with packages from £299.",
+  "intro": "Slough hosts some of the biggest weddings in the Thames Valley, with banqueting suites that seat several hundred guests, alongside Heathrow-area hotel conferences and family parties in Langley, Cippenham and Burnham. Our team brings the booth, attendant and props and handles the build.",
   "sections": [
     {
       "heading": "Planning a booth for a large South Asian wedding",
@@ -23,7 +23,7 @@
     {
       "heading": "The booths Slough families and businesses ask for",
       "paragraphs": [
-        "The Party Booth is the obvious choice when privacy matters, and the Inflatable Booth, with its glow matched to the wedding colours, is a showpiece for banqueting suites with high ceilings. The Magic Mirror is popular for receptions in hotels and for smaller family celebrations, and the 360 Booth is in demand for sangeets and birthdays, where slow-motion video set to music fits the mood. Because the 360 platform needs clear floor space and power, we confirm the exact requirements with the venue at quote stage."
+        "The Party Booth is the obvious choice when privacy matters, and the Inflatable Booth, with its glow matched to the wedding colours, is a showpiece for banqueting suites with high ceilings. The Magic Mirror is popular for receptions in hotels and for smaller family celebrations."
       ]
     },
     {
@@ -48,15 +48,23 @@
     {
       "heading": "What a Slough booking includes",
       "paragraphs": [
-        "Packages start at £299. A deposit of £80 secures the date and the balance is due one month before your event. You get a professional attendant, unlimited sessions, props, a custom print or overlay template with text and logo, guest book on print booths, digital copies with email and social sharing, LED lighting and public liability insurance; many banqueting venues ask for the certificate, and we send it on request. Green screen is available, and we are rated 5 stars on Trustpilot."
+        "Packages are quoted individually. A deposit of £80 secures the date and the balance is due one month before your event. You get a professional attendant, unlimited sessions, props, a custom print or overlay template with text and logo, guest book on print booths, digital copies with email and social sharing, LED lighting and public liability insurance; many banqueting venues ask for the certificate, and we send it on request. Green screen is available, and we are rated 5 stars on Trustpilot."
       ]
     }
   ],
   "popularBooths": [
-    { "slug": "party-booth", "reason": "The enclosed curtain gives privacy for ladies' sessions at South Asian weddings in the town's banqueting suites." },
-    { "slug": "inflatable-booth", "reason": "High-ceilinged banqueting halls suit a glowing showpiece that holds ten guests and matches the wedding colours." },
-    { "slug": "magic-mirror", "reason": "Hotel receptions near Heathrow and smaller family celebrations in Langley and Burnham favour the classic mirror." },
-    { "slug": "360-booth", "reason": "Sangeets and milestone birthdays want slow-motion video set to music for instant sharing." }
+    {
+      "slug": "party-booth",
+      "reason": "The enclosed curtain gives privacy for ladies' sessions at South Asian weddings in the town's banqueting suites."
+    },
+    {
+      "slug": "inflatable-booth",
+      "reason": "High-ceilinged banqueting halls suit a glowing showpiece that holds ten guests and matches the wedding colours."
+    },
+    {
+      "slug": "magic-mirror",
+      "reason": "Hotel receptions near Heathrow and smaller family celebrations in Langley and Burnham favour the classic mirror."
+    }
   ],
   "faqs": [
     {
@@ -84,5 +92,5 @@
       "a": "Yes, as long as you supply the exact wording. We design the template with your names, date and any message in the language or languages you want, and send a proof to approve before the event."
     }
   ],
-  "todos": ["TODO: client to supply 360 Booth dimensions/space/power"]
+  "todos": []
 }

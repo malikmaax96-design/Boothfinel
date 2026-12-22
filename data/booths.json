@@ -3,9 +3,9 @@
   "booths": [
     { "slug": "lcd-slimpod",       "urlSlug": "lcd-slimpod-hire",            "image": "booth-slimpod",    "formValue": "LCD SlimPod" },
     { "slug": "magic-mirror",      "urlSlug": "magic-mirror-hire",           "image": "booth-magic",      "formValue": "Magic Mirror" },
-    { "slug": "360-booth",         "urlSlug": "360-photo-booth-hire",        "image": "booth-360",        "formValue": "360 Booth", "imageTodo": "TODO: client to supply a 360 Booth photo (placeholder graphic in use)" },
     { "slug": "selfie-mirror-pod", "urlSlug": "selfie-mirror-pod-hire",      "image": "booth-selfie",     "formValue": "Selfie Mirror Pod" },
-    { "slug": "retro-pod",         "urlSlug": "retro-pod-hire",              "image": "vintage-retro-pod-christmas-party",      "formValue": "Retro Pod" },
+    { "slug": "retro-pod",         "urlSlug": "retro-pod-hire",              "image": "booth-retro",      "formValue": "Retro Pod", "imageTodo": "TODO: client to supply their own Retro Pod photo (current image is a supplier stock photo with a watermark)" },
+    { "slug": "vintage-retro-pod", "urlSlug": "vintage-retro-pod-hire",      "image": "vintage-retro-pod-christmas-party", "formValue": "Vintage Retro Pod" },
     { "slug": "party-booth",       "urlSlug": "party-booth-hire",            "image": "booth-party",      "formValue": "Party Booth" },
     { "slug": "inflatable-booth",  "urlSlug": "inflatable-photo-booth-hire", "image": "booth-inflatable", "formValue": "Inflatable Booth", "imageTodo": "TODO: client to supply a higher-resolution Inflatable Booth photo (current source is 280×280px)" },
     { "slug": "gif-booth",         "urlSlug": "gif-booth-hire",              "image": "booth-gif",        "formValue": "GIF Booth" }

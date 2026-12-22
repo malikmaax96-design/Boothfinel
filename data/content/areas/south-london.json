@@ -1,10 +1,10 @@
 {
   "slug": "south-london",
   "title": "Photo Booth Hire South London | Boothdrop Entertainment",
-  "metaDescription": "Photo booth hire in Croydon, Sutton, Clapham, Brixton and across South London. Attendant, props, prints and setup included from £299. Get a free quote.",
+  "metaDescription": "Photo booth hire in Croydon, Sutton, Clapham, Brixton and across South London. Attendant, props, prints and setup included. Get a free quote.",
   "h1": "Photo Booth Hire in South London",
   "primaryKeyword": "photo booth hire South London",
-  "intro": "Whether the party is in a Croydon hotel, a Clapham pub, a Dulwich school hall or a village hall near the Surrey border, Boothdrop Entertainment brings the photo booth, the attendant and the props. Unlimited sessions, free delivery and setup, a custom print template and digital copies are included in every package from £299.",
+  "intro": "Whether the party is in a Croydon hotel, a Clapham pub, a Dulwich school hall or a village hall near the Surrey border, Boothdrop Entertainment brings the photo booth, the attendant and the props. Unlimited sessions, free delivery and setup, a custom print template and digital copies are included in every package.",
   "sections": [
     {
       "heading": "Church halls, hotels and pubs: South London's venue mix",
@@ -49,16 +49,40 @@
     }
   ],
   "popularBooths": [
-    { "slug": "lcd-slimpod", "reason": "Pub function rooms and church halls across Croydon, Sutton and Lambeth need a booth that is slim, affordable and happy on a staircase." },
-    { "slug": "party-booth", "reason": "Proms in hotel suites and 18ths in pub rooms get the curtained privacy that teenagers and big friendship groups love." },
-    { "slug": "selfie-mirror-pod", "reason": "Hotel and golf club weddings on the Surrey edge get a DSLR mirror experience without giving up more than 2m by 2m of floor." }
+    {
+      "slug": "lcd-slimpod",
+      "reason": "Pub function rooms and church halls across Croydon, Sutton and Lambeth need a booth that is slim, affordable and happy on a staircase."
+    },
+    {
+      "slug": "party-booth",
+      "reason": "Proms in hotel suites and 18ths in pub rooms get the curtained privacy that teenagers and big friendship groups love."
+    },
+    {
+      "slug": "selfie-mirror-pod",
+      "reason": "Hotel and golf club weddings on the Surrey edge get a DSLR mirror experience without giving up more than 2m by 2m of floor."
+    }
   ],
   "faqs": [
-    { "q": "Where will you park for a pub in Clapham or Brixton?", "a": "Pubs and bars in the inner south rarely have a car park, so we unload at the kerb or in a side road, wheel the kit in on trolleys and move the van to a parking space nearby. Hotels in Croydon and most church halls have on-site parking, which makes it simpler still." },
-    { "q": "Our party is in an upstairs function room. Which booths can you bring?", "a": "The LCD SlimPod, GIF Booth, Retro Pod and Selfie Mirror Pod are carried up stairs without difficulty. The Magic Mirror, Party Booth and Inflatable Booth need a lift or a ground-floor room, so let us know about the stairs when you get in touch and we will advise." },
-    { "q": "Is there a travel charge for Purley, Coulsdon or the Surrey edge?", "a": "No. Delivery, setup and pack-down are included across South London and over the Surrey border. If a travel contribution ever applies to a far-flung venue, it is shown on the quote up front, and the Surrey edge is well within our normal range." },
-    { "q": "Our venue has a midnight curfew. When do you pack down?", "a": "We plan pack-down to fit inside the curfew. Tell us the venue's rules when you enquire and we will agree a closing time for the booth that leaves enough time to clear the room quietly before guests have to leave, and build that into the quote." },
-    { "q": "Can you supply insurance documents for a school prom?", "a": "Yes. We hold public liability insurance and send the certificate to schools, hotels and planners on request, which is usually needed before a prom committee can confirm a supplier. Ask when you book and we will email it straight over." }
+    {
+      "q": "Where will you park for a pub in Clapham or Brixton?",
+      "a": "Pubs and bars in the inner south rarely have a car park, so we unload at the kerb or in a side road, wheel the kit in on trolleys and move the van to a parking space nearby. Hotels in Croydon and most church halls have on-site parking, which makes it simpler still."
+    },
+    {
+      "q": "Our party is in an upstairs function room. Which booths can you bring?",
+      "a": "The LCD SlimPod, GIF Booth, Retro Pod and Selfie Mirror Pod are carried up stairs without difficulty. The Magic Mirror, Party Booth and Inflatable Booth need a lift or a ground-floor room, so let us know about the stairs when you get in touch and we will advise."
+    },
+    {
+      "q": "Is there a travel charge for Purley, Coulsdon or the Surrey edge?",
+      "a": "No. Delivery, setup and pack-down are included across South London and over the Surrey border. If a travel contribution ever applies to a far-flung venue, it is shown on the quote up front, and the Surrey edge is well within our normal range."
+    },
+    {
+      "q": "Our venue has a midnight curfew. When do you pack down?",
+      "a": "We plan pack-down to fit inside the curfew. Tell us the venue's rules when you enquire and we will agree a closing time for the booth that leaves enough time to clear the room quietly before guests have to leave, and build that into the quote."
+    },
+    {
+      "q": "Can you supply insurance documents for a school prom?",
+      "a": "Yes. We hold public liability insurance and send the certificate to schools, hotels and planners on request, which is usually needed before a prom committee can confirm a supplier. Ask when you book and we will email it straight over."
+    }
   ],
   "todos": []
 }

@@ -1,3 +1,22 @@
+# Fix update (22 December 2026) — do this one
+
+File to upload: `boothdrop-fix-update.zip`
+
+1. Open Hostinger File Manager and go into `public_html`.
+2. Upload `boothdrop-fix-update.zip` there.
+3. Tap the ZIP, choose **Extract**, then **Here, replacing existing files**, then **Extract and replace**.
+4. Delete this one old file by hand: `public_html/booths/360-photo-booth-hire.html`. A ZIP cannot delete files, so this step is needed to remove the 360 Booth page.
+5. Delete the ZIP from `public_html`.
+6. Open the site in a private browser window and check:
+   - Home page: no 360 Booth. Only the LCD SlimPod shows "From £299".
+   - `/booths/retro-pod-hire` shows the old Retro Pod.
+   - `/booths/vintage-retro-pod-hire` shows the wooden tripod booth.
+   - `/booths/magic-mirror-hire` shows "Price on request".
+
+The older steps below are for the first upload and are already done.
+
+---
+
 # How to upload the update to Hostinger
 
 You need one file: `boothdrop-location-update.zip`. Save it on your computer first.

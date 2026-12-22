@@ -1,16 +1,16 @@
 {
   "slug": "east-london",
   "title": "Photo Booth Hire East London | Boothdrop Entertainment",
-  "metaDescription": "360 booths, Magic Mirrors and slim pods for East London weddings, warehouse parties and corporate events, Shoreditch to Romford. Get a free quote today.",
+  "metaDescription": "GIF Booths, Magic Mirrors and slim pods for East London weddings, warehouse parties and corporate events, Shoreditch to Romford. Get a free quote today.",
   "h1": "Photo Booth Hire in East London",
   "primaryKeyword": "photo booth hire East London",
-  "intro": "East London stretches from the warehouse venues of Hackney and Shoreditch, through Canary Wharf and Stratford, out to the banqueting halls of Ilford and Romford, and Boothdrop Entertainment covers all of it. Choose from eight booths including the 360 Booth and Magic Mirror, with attendant, props and setup included from £299.",
+  "intro": "East London stretches from the warehouse venues of Hackney and Shoreditch, through Canary Wharf and Stratford, out to the banqueting halls of Ilford and Romford, and Boothdrop Entertainment covers all of it. Choose from eight booths including the GIF Booth and Magic Mirror, with attendant, props and setup included.",
   "sections": [
     {
-      "heading": "Why the 360 Booth books so well out east",
+      "heading": "Why the GIF Booth books so well out east",
       "paragraphs": [
-        "Social-first events are East London's speciality, and the 360 Booth fits them perfectly: guests stand on a platform while a camera arm sweeps around them, producing slow-motion video with music and a branded overlay that is on their phones within seconds. It is a regular request for launches in Shoreditch, milestone birthdays in Hackney and Asian weddings in Ilford alike. Space and power requirements for the 360 vary by venue, so we confirm them with you at quote stage.",
-        "The GIF Booth is its digital-only cousin for brand activations where nobody wants paper. On the wedding side the Magic Mirror remains the favourite for banqueting-hall receptions in Redbridge and Havering, printing for every guest and handling eight people per shot, and the Inflatable Booth is the one to pick when you have a huge hall and a theme colour to match."
+        "Social-first events are East London's speciality, and the GIF Booth fits them perfectly: guests record GIFs, boomerangs and stills that land on their phones within seconds, each with a branded animated overlay. It is a regular request for launches in Shoreditch, milestone birthdays in Hackney and Asian weddings in Ilford alike.",
+        "It is digital-only, which suits brand activations where nobody wants paper. On the wedding side the Magic Mirror remains the favourite for banqueting-hall receptions in Redbridge and Havering, printing for every guest and handling eight people per shot, and the Inflatable Booth is the one to pick when you have a huge hall and a theme colour to match."
       ]
     },
     {
@@ -38,7 +38,7 @@
       "heading": "Asian weddings, launches and Christmas parties",
       "paragraphs": [
         "Asian weddings are a large share of our East London bookings, especially in Ilford, Newbury Park, Barking and Romford, and the planning advice is simple: tell us which events the booth is for, because a mehndi, a reception and a walima all have different rooms, guest counts and finish times. Prints with the couple's names and the date in your chosen colours are included, and the attendant keeps the queue moving when 400 guests arrive at once.",
-        "Corporate Christmas parties in Canary Wharf and Stratford book up from September. Product launches and agency parties in Shoreditch tend to want the GIF Booth or 360 for instant content. Proms for schools in Newham, Waltham Forest and Redbridge mostly land in late June, and birthdays run from children's parties in community centres in Leyton and Walthamstow to 40ths in Hackney bars."
+        "Corporate Christmas parties in Canary Wharf and Stratford book up from September. Product launches and agency parties in Shoreditch tend to want the GIF Booth for instant content. Proms for schools in Newham, Waltham Forest and Redbridge mostly land in late June, and birthdays run from children's parties in community centres in Leyton and Walthamstow to 40ths in Hackney bars."
       ]
     },
     {
@@ -50,20 +50,40 @@
     }
   ],
   "popularBooths": [
-    { "slug": "360-booth", "reason": "Shoreditch launches, Hackney birthdays and Ilford receptions all want slow-motion video that guests share the same night." },
-    { "slug": "gif-booth", "reason": "Brand activations and agency parties in the east prefer instant digital content with no prints and the smallest footprint." },
-    { "slug": "magic-mirror", "reason": "Banqueting-hall weddings in Redbridge and Havering want a showpiece mirror that prints for every one of eight guests per shot." },
-    { "slug": "inflatable-booth", "reason": "Huge halls in Ilford and Romford have the space for a glowing enclosure matched to the wedding colours." }
+    {
+      "slug": "gif-booth",
+      "reason": "Brand activations and agency parties in the east prefer instant digital content with no prints and the smallest footprint."
+    },
+    {
+      "slug": "magic-mirror",
+      "reason": "Banqueting-hall weddings in Redbridge and Havering want a showpiece mirror that prints for every one of eight guests per shot."
+    },
+    {
+      "slug": "inflatable-booth",
+      "reason": "Huge halls in Ilford and Romford have the space for a glowing enclosure matched to the wedding colours."
+    }
   ],
   "faqs": [
-    { "q": "Where do you unload at a banqueting hall in Ilford or Romford?", "a": "Almost all of them have a car park or a service entrance, and we unload straight into the hall from there. For venues on busy high streets with no forecourt, we unload at the kerb, move the kit inside on trolleys and park the van nearby for the evening." },
-    { "q": "Our venue is upstairs in a railway arch with no lift. What can you bring?", "a": "The LCD SlimPod, GIF Booth, Retro Pod and Selfie Mirror Pod all go up stairs without trouble. The Magic Mirror, Party Booth and Inflatable Booth need a lift or ground-floor access. Tell us about the staircase when you enquire and we will recommend the right option for the room." },
-    { "q": "Is there a travel charge for Romford, Upminster or Hornchurch?", "a": "No. Delivery, setup and pack-down are included throughout East London, Havering included. Should a travel contribution ever apply to a far-flung venue, it is shown on the quote up front rather than appearing later." },
-    { "q": "Can the booth run late at an Asian wedding reception?", "a": "Yes. Receptions in Ilford, Barking and Romford often finish after midnight, and we quote the hire window to match the real finish time rather than a standard slot. Check that the venue allows suppliers to pack down at that hour and let us know." },
-    { "q": "What does a Canary Wharf office need from you before the event?", "a": "Usually a booked loading-bay slot, our vehicle registration and a copy of our public liability insurance. We supply all three once the booking is confirmed, so pass us the building manager's contact details and we will deal with them directly." },
-    { "q": "How much space does the 360 Booth need?", "a": "The 360 Booth needs a clear area for the platform and the rotating camera arm, plus room for guests to queue safely. We confirm the exact space and power requirements for your venue at quote stage, so send us the room dimensions and a photo if you can." }
+    {
+      "q": "Where do you unload at a banqueting hall in Ilford or Romford?",
+      "a": "Almost all of them have a car park or a service entrance, and we unload straight into the hall from there. For venues on busy high streets with no forecourt, we unload at the kerb, move the kit inside on trolleys and park the van nearby for the evening."
+    },
+    {
+      "q": "Our venue is upstairs in a railway arch with no lift. What can you bring?",
+      "a": "The LCD SlimPod, GIF Booth, Retro Pod and Selfie Mirror Pod all go up stairs without trouble. The Magic Mirror, Party Booth and Inflatable Booth need a lift or ground-floor access. Tell us about the staircase when you enquire and we will recommend the right option for the room."
+    },
+    {
+      "q": "Is there a travel charge for Romford, Upminster or Hornchurch?",
+      "a": "No. Delivery, setup and pack-down are included throughout East London, Havering included. Should a travel contribution ever apply to a far-flung venue, it is shown on the quote up front rather than appearing later."
+    },
+    {
+      "q": "Can the booth run late at an Asian wedding reception?",
+      "a": "Yes. Receptions in Ilford, Barking and Romford often finish after midnight, and we quote the hire window to match the real finish time rather than a standard slot. Check that the venue allows suppliers to pack down at that hour and let us know."
+    },
+    {
+      "q": "What does a Canary Wharf office need from you before the event?",
+      "a": "Usually a booked loading-bay slot, our vehicle registration and a copy of our public liability insurance. We supply all three once the booking is confirmed, so pass us the building manager's contact details and we will deal with them directly."
+    }
   ],
-  "todos": [
-    "TODO: client to supply 360 Booth dimensions/space/power"
-  ]
+  "todos": []
 }

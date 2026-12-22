@@ -11,7 +11,6 @@
   "formHandlerFallback": "https://formsubmit.co/info.boothdrop@boothdrop.co.uk",
   "bookingWidget": "https://boothdrop.s1.boothbook.com/widgets/booking-widget",
   "bookingWidgetScript": "https://boothdrop.s1.boothbook.com/app/widget.js",
-  "priceFrom": 299,
   "deposit": 80,
   "priceRange": "££",
   "social": {

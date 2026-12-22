@@ -1,10 +1,10 @@
 {
   "slug": "central-london",
   "title": "Photo Booth Hire Central London | Boothdrop Entertainment",
-  "metaDescription": "Slim, tidy photo booths for central London hotels, livery halls, offices and bars. Attendant, props and prints included, from £299. Get a free quote today.",
+  "metaDescription": "Slim, tidy photo booths for central London hotels, livery halls, offices and bars. Attendant, props and prints included. Get a free quote today.",
   "h1": "Photo Booth Hire in Central London",
   "primaryKeyword": "photo booth hire Central London",
-  "intro": "Central London venues are brilliant and demanding in equal measure: loading bays with time limits, goods lifts, no parking and rooms where every square metre counts. Our team hires photo booths into the City, Westminster and the West End every week, and we know how to make it painless. Attendant, delivery and setup are all included from £299.",
+  "intro": "Central London venues are brilliant and demanding in equal measure: loading bays with time limits, goods lifts, no parking and rooms where every square metre counts. Our team hires photo booths into the City, Westminster and the West End every week, and we know how to make it painless. Attendant, delivery and setup are all included.",
   "sections": [
     {
       "heading": "Timed deliveries, goods lifts and the Congestion Charge",
@@ -24,12 +24,12 @@
       "heading": "Booths that fit a city-centre room",
       "paragraphs": [
         "The LCD SlimPod suits the centre better than anything else in our range. It is 36 centimetres wide, stands on 1.5m by 2m of floor, runs from a single plug and includes smart background removal, so a plain corner of a boardroom becomes any backdrop you like without a green screen. The GIF Booth uses the same slim hardware for digital-only events, which is exactly what agencies want for launches and press nights in Soho and Shoreditch.",
-        "The Retro Pod brings a vintage wooden tripod and a glowing LED frame to venues that like classic photo-strip prints, while the Selfie Mirror Pod gives hotels and clubs a DSLR-quality mirror experience on a 2m by 2m patch of floor. The full Magic Mirror still books well for ballroom weddings in Mayfair and Westminster, where the room is large enough to show it off."
+        "The Retro Pod brings an inbuilt printer and a tidy footprint to venues that like classic photo-strip prints, while the Selfie Mirror Pod gives hotels and clubs a DSLR-quality mirror experience on a 2m by 2m patch of floor. The full Magic Mirror still books well for ballroom weddings in Mayfair and Westminster, where the room is large enough to show it off."
       ],
       "list": [
         "LCD SlimPod: narrowest footprint, most affordable, background removal built in",
         "GIF Booth: digital-only, instant QR and email delivery, ideal for launches",
-        "Retro Pod: vintage wooden tripod, LED frame, classic strip prints",
+        "Retro Pod: inbuilt printer, minimal cables, classic strip prints",
         "Selfie Mirror Pod: DSLR mirror on 2m by 2m of floor",
         "Magic Mirror: full-length showpiece for ballroom weddings"
       ]
@@ -50,18 +50,48 @@
     }
   ],
   "popularBooths": [
-    { "slug": "lcd-slimpod", "reason": "At 36cm wide with one plug and built-in background removal, it fits the small private rooms and boardrooms of the centre." },
-    { "slug": "gif-booth", "reason": "Agencies and brands in Soho and Shoreditch want instant digital content for launches, and this has the smallest footprint of all." },
-    { "slug": "retro-pod", "reason": "The vintage wooden tripod sits comfortably in a listed room while still giving guests classic strip prints." },
-    { "slug": "selfie-mirror-pod", "reason": "A DSLR mirror experience on 2m by 2m of floor suits hotel suites and members' clubs that cannot spare more space." }
+    {
+      "slug": "lcd-slimpod",
+      "reason": "At 36cm wide with one plug and built-in background removal, it fits the small private rooms and boardrooms of the centre."
+    },
+    {
+      "slug": "gif-booth",
+      "reason": "Agencies and brands in Soho and Shoreditch want instant digital content for launches, and this has the smallest footprint of all."
+    },
+    {
+      "slug": "retro-pod",
+      "reason": "The inbuilt printer and minimal cabling keep a listed room tidy while still giving guests classic strip prints."
+    },
+    {
+      "slug": "selfie-mirror-pod",
+      "reason": "A DSLR mirror experience on 2m by 2m of floor suits hotel suites and members' clubs that cannot spare more space."
+    }
   ],
   "faqs": [
-    { "q": "There is no parking at our venue at all. How do you unload?", "a": "We use the loading bay or service road, which nearly every central venue has, unload the kit onto trolleys, and move the van before the time limit runs out. If the venue needs a registration or a booked slot, we arrange it as soon as the booking is confirmed." },
-    { "q": "The function room is up two flights with no lift. Which booths still work?", "a": "The LCD SlimPod, GIF Booth, Retro Pod and Selfie Mirror Pod are all light enough to carry up stairs. The Magic Mirror, Party Booth and Inflatable Booth need a goods lift or a ground-floor room, so if your venue has neither, one of the slim pods is the right choice." },
-    { "q": "Is there a travel charge for central London?", "a": "No. Delivery, setup and pack-down are included wherever you are in the centre. If a travel contribution ever applies to a far-flung venue, it is shown on the quote up front, and for a central London address that is not something you need to think about." },
-    { "q": "Do you deal with the Congestion Charge and ULEZ?", "a": "Yes. Both are handled and paid by us as part of free delivery. We plan the route and the vehicle for the day, and there is nothing for you to arrange or pay separately, whatever time the event starts or finishes." },
-    { "q": "Can a booth fit in a small private dining room?", "a": "Usually. The LCD SlimPod and GIF Booth need just 1.5m by 2m of floor and are 36cm wide, so a spare corner near a socket is enough. Send a photo or floor plan and we will confirm which booth fits before you pay the deposit." },
-    { "q": "The venue wants our insurance documents before letting suppliers in. Can you send them?", "a": "Of course. We hold public liability insurance and can email the certificate to your venue or planner on request. City hotels and livery halls often ask for it alongside a vehicle registration, so request it early and we will send both together." }
+    {
+      "q": "There is no parking at our venue at all. How do you unload?",
+      "a": "We use the loading bay or service road, which nearly every central venue has, unload the kit onto trolleys, and move the van before the time limit runs out. If the venue needs a registration or a booked slot, we arrange it as soon as the booking is confirmed."
+    },
+    {
+      "q": "The function room is up two flights with no lift. Which booths still work?",
+      "a": "The LCD SlimPod, GIF Booth, Retro Pod and Selfie Mirror Pod are all light enough to carry up stairs. The Magic Mirror, Party Booth and Inflatable Booth need a goods lift or a ground-floor room, so if your venue has neither, one of the slim pods is the right choice."
+    },
+    {
+      "q": "Is there a travel charge for central London?",
+      "a": "No. Delivery, setup and pack-down are included wherever you are in the centre. If a travel contribution ever applies to a far-flung venue, it is shown on the quote up front, and for a central London address that is not something you need to think about."
+    },
+    {
+      "q": "Do you deal with the Congestion Charge and ULEZ?",
+      "a": "Yes. Both are handled and paid by us as part of free delivery. We plan the route and the vehicle for the day, and there is nothing for you to arrange or pay separately, whatever time the event starts or finishes."
+    },
+    {
+      "q": "Can a booth fit in a small private dining room?",
+      "a": "Usually. The LCD SlimPod and GIF Booth need just 1.5m by 2m of floor and are 36cm wide, so a spare corner near a socket is enough. Send a photo or floor plan and we will confirm which booth fits before you pay the deposit."
+    },
+    {
+      "q": "The venue wants our insurance documents before letting suppliers in. Can you send them?",
+      "a": "Of course. We hold public liability insurance and can email the certificate to your venue or planner on request. City hotels and livery halls often ask for it alongside a vehicle registration, so request it early and we will send both together."
+    }
   ],
   "todos": []
 }

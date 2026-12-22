@@ -4,7 +4,7 @@
   "metaDescription": "Photo booth hire for North London weddings, parties and corporate events, Barnet to Islington. Attendant, props and prints included. Call 07368 631 516.",
   "h1": "Photo Booth Hire in North London",
   "primaryKeyword": "photo booth hire North London",
-  "intro": "From banqueting suites in Enfield to pubs with function rooms in Crouch End, North London hosts a huge variety of celebrations, and Boothdrop Entertainment supplies photo booths to all of them. A professional attendant, free delivery, unlimited sessions and a personalised print template come with every package from £299.",
+  "intro": "From banqueting suites in Enfield to pubs with function rooms in Crouch End, North London hosts a huge variety of celebrations, and Boothdrop Entertainment supplies photo booths to all of them. A professional attendant, free delivery, unlimited sessions and a personalised print template come with every package.",
   "sections": [
     {
       "heading": "Weddings, bar mitzvahs and big birthdays north of the river",
@@ -49,17 +49,44 @@
     }
   ],
   "popularBooths": [
-    { "slug": "magic-mirror", "reason": "Large community weddings in the area's banqueting suites want a showpiece that prints for all eight guests in every shot." },
-    { "slug": "inflatable-booth", "reason": "Guest lists of 300 or more and theme-matched colours make the glowing enclosure a natural fit for big North London receptions." },
-    { "slug": "lcd-slimpod", "reason": "Upstairs pub rooms and community halls in Islington and Crouch End need something slim that can be carried up a staircase." },
-    { "slug": "party-booth", "reason": "Proms and 18ths across Barnet, Enfield and Haringey love the privacy of a curtained booth." }
+    {
+      "slug": "magic-mirror",
+      "reason": "Large community weddings in the area's banqueting suites want a showpiece that prints for all eight guests in every shot."
+    },
+    {
+      "slug": "inflatable-booth",
+      "reason": "Guest lists of 300 or more and theme-matched colours make the glowing enclosure a natural fit for big North London receptions."
+    },
+    {
+      "slug": "lcd-slimpod",
+      "reason": "Upstairs pub rooms and community halls in Islington and Crouch End need something slim that can be carried up a staircase."
+    },
+    {
+      "slug": "party-booth",
+      "reason": "Proms and 18ths across Barnet, Enfield and Haringey love the privacy of a curtained booth."
+    }
   ],
   "faqs": [
-    { "q": "Where will you park at a banqueting suite or community hall?", "a": "Banqueting suites and hotels across Enfield, Barnet and Haringey nearly always have a car park or service yard, and we unload there. Community halls and pubs usually mean street parking nearby; we unload at the door, wheel the kit in on trolleys and move the van afterwards." },
-    { "q": "The party is in an upstairs pub room with no lift. Can you still come?", "a": "Yes. The LCD SlimPod, GIF Booth, Retro Pod and Selfie Mirror Pod are carried up stairs regularly. The Magic Mirror, Party Booth and Inflatable Booth are heavier and need a lift or a ground-floor room, so mention the stairs when you enquire and we will steer you to the right booth." },
-    { "q": "Do you charge for travel within North London?", "a": "No. Delivery, setup and pack-down are included across all five boroughs and the Hertfordshire edge. If a travel contribution ever applies to a far-flung venue, it is shown on the quote up front, so there are never surprises on the day." },
-    { "q": "Can the booth stay until the end of a late Greek or Asian wedding?", "a": "Yes. Receptions in the area often run well past midnight and we quote the hire window to match your finish time. Just check that the venue allows suppliers to stay and pack down at that hour, and tell us when you enquire." },
-    { "q": "Can the print design include wording in another language?", "a": "The print template is custom for every booking, with your own text and a logo or motif. Send us the exact wording you want along with any artwork, and we will produce a proof for you to approve before the event." }
+    {
+      "q": "Where will you park at a banqueting suite or community hall?",
+      "a": "Banqueting suites and hotels across Enfield, Barnet and Haringey nearly always have a car park or service yard, and we unload there. Community halls and pubs usually mean street parking nearby; we unload at the door, wheel the kit in on trolleys and move the van afterwards."
+    },
+    {
+      "q": "The party is in an upstairs pub room with no lift. Can you still come?",
+      "a": "Yes. The LCD SlimPod, GIF Booth, Retro Pod and Selfie Mirror Pod are carried up stairs regularly. The Magic Mirror, Party Booth and Inflatable Booth are heavier and need a lift or a ground-floor room, so mention the stairs when you enquire and we will steer you to the right booth."
+    },
+    {
+      "q": "Do you charge for travel within North London?",
+      "a": "No. Delivery, setup and pack-down are included across all five boroughs and the Hertfordshire edge. If a travel contribution ever applies to a far-flung venue, it is shown on the quote up front, so there are never surprises on the day."
+    },
+    {
+      "q": "Can the booth stay until the end of a late Greek or Asian wedding?",
+      "a": "Yes. Receptions in the area often run well past midnight and we quote the hire window to match your finish time. Just check that the venue allows suppliers to stay and pack down at that hour, and tell us when you enquire."
+    },
+    {
+      "q": "Can the print design include wording in another language?",
+      "a": "The print template is custom for every booking, with your own text and a logo or motif. Send us the exact wording you want along with any artwork, and we will produce a proof for you to approve before the event."
+    }
   ],
   "todos": []
 }

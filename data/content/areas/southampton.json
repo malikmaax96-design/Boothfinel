@@ -1,10 +1,10 @@
 {
   "slug": "southampton",
   "title": "Photo Booth Hire Southampton | Boothdrop Entertainment",
-  "metaDescription": "Southampton photo booth hire for waterfront weddings, university balls, corporate events and parties. Attendant and setup included from £299. Get a quote.",
+  "metaDescription": "Southampton photo booth hire for waterfront weddings, university balls, corporate events and parties. Attendant and setup included. Get a quote.",
   "h1": "Southampton Photo Booth Hire",
   "primaryKeyword": "photo booth hire Southampton",
-  "intro": "Southampton is a port city with a waterfront, two universities and a calendar full of weddings, balls and company events. Boothdrop Entertainment delivers photo booths across the city and the towns along the Solent, with an attendant, props and a custom print design in every package, from £299.",
+  "intro": "Southampton is a port city with a waterfront, two universities and a calendar full of weddings, balls and company events. Boothdrop Entertainment delivers photo booths across the city and the towns along the Solent, with an attendant, props and a custom print design in every package.",
   "sections": [
     {
       "heading": "Photo booths for a city by the water",
@@ -16,7 +16,7 @@
     {
       "heading": "Student balls and graduation parties",
       "paragraphs": [
-        "With two universities, Southampton has a long season of society balls, sports club dinners and graduation parties. These events need a booth that is fast, because hundreds of people want a turn. The Selfie Mirror Pod prints a copy for each person in the shot, and the GIF Booth sends everything to phones with no printing at all. The 360 Booth, which films guests in slow motion from a moving camera arm, is the one students ask for by name."
+        "With two universities, Southampton has a long season of society balls, sports club dinners and graduation parties. These events need a booth that is fast, because hundreds of people want a turn. The Selfie Mirror Pod prints a copy for each person in the shot, and the GIF Booth sends everything to phones with no printing at all."
       ]
     },
     {
@@ -27,8 +27,7 @@
       "list": [
         "Magic Mirror for hotel and waterside receptions",
         "Vintage Retro Pod for smaller and rustic venues",
-        "Selfie Mirror Pod and GIF Booth for balls and big guest lists",
-        "360 Booth for milestone birthdays and student events"
+        "Selfie Mirror Pod and GIF Booth for balls and big guest lists"
       ]
     },
     {
@@ -46,7 +45,7 @@
     {
       "heading": "Booking and price",
       "paragraphs": [
-        "Hire in Southampton is priced from £299. To book, you pay an £80 deposit and then the balance one month before the date. Delivery, setup and pack-down are part of the package, and any travel contribution for a distant venue would be listed on the quote before you commit. Message us on WhatsApp, call 07368 631 516 or fill in the form and you will have a quote within 24 hours."
+        "Hire in Southampton is priced to suit your event. To book, you pay an £80 deposit and then the balance one month before the date. Delivery, setup and pack-down are part of the package, and any travel contribution for a distant venue would be listed on the quote before you commit. Message us on WhatsApp, call 07368 631 516 or fill in the form and you will have a quote within 24 hours."
       ]
     }
   ],
@@ -60,11 +59,7 @@
       "reason": "Fast, with a print for each guest, which is what a university ball with a long queue needs."
     },
     {
-      "slug": "360-booth",
-      "reason": "Slow-motion video is the most requested extra at student events and milestone birthdays in the city."
-    },
-    {
-      "slug": "retro-pod",
+      "slug": "vintage-retro-pod",
       "reason": "A wooden tripod booth with a guest book for smaller receptions and rustic venues near the New Forest."
     }
   ],

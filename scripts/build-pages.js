@@ -282,11 +282,20 @@ const content = {
  * Derived structural data
  * ──────────────────────────────────────────────────────────────────────────── */
 
+// A booth shows a price only when its content file sets one; every other booth is quote-only.
+function publishedPrice(value, slug) {
+  if (value === undefined || value === null) return null;
+  if (!Number.isInteger(value) || value <= 0) throw new Error(`Invalid priceFrom for booth ${slug}: ${JSON.stringify(value)}`);
+  return value;
+}
+
 const booths = structure.booths.map((b) => {
   const copy = content.booths.get(b.slug);
   if (!copy) throw new Error(`Missing booth content: data/content/booths/${b.slug}.json`);
-  return { ...b, ...copy, urlSlug: b.urlSlug, href: `/booths/${b.urlSlug}`, priceFrom: copy.priceFrom || site.priceFrom };
+  return { ...b, ...copy, urlSlug: b.urlSlug, href: `/booths/${b.urlSlug}`, priceFrom: publishedPrice(copy.priceFrom, b.slug) };
 });
+// Home page headline price: the cheapest booth that publishes a price (null when none does).
+const startingOffer = booths.filter((b) => b.priceFrom !== null).sort((a, b) => a.priceFrom - b.priceFrom)[0] || null;
 const boothBySlug = new Map(booths.map((b) => [b.slug, b]));
 
 const events = structure.events.map((e) => {
@@ -432,8 +441,7 @@ function businessNode() {
     makesOffer: booths.map((b) => ({
       '@type': 'Offer',
       itemOffered: { '@type': 'Service', name: `${b.name} hire`, url: `${site.url}${b.href}` },
-      priceCurrency: 'GBP',
-      price: String(b.priceFrom),
+      ...(b.priceFrom !== null ? { priceCurrency: 'GBP', price: String(b.priceFrom) } : {}),
     })),
   };
   if (site.address) {
@@ -502,9 +510,9 @@ function serviceNode(booth) {
     image: `${site.url}${imageShareUrl(booth.image)}`,
     offers: {
       '@type': 'Offer',
-      priceCurrency: 'GBP',
-      price: String(booth.priceFrom),
-      priceSpecification: { '@type': 'PriceSpecification', minPrice: booth.priceFrom, priceCurrency: 'GBP' },
+      ...(booth.priceFrom !== null
+        ? { priceCurrency: 'GBP', price: String(booth.priceFrom), priceSpecification: { '@type': 'PriceSpecification', minPrice: booth.priceFrom, priceCurrency: 'GBP' } }
+        : {}),
       availability: 'https://schema.org/InStock',
       url: `${site.url}${booth.href}`,
     },
@@ -519,7 +527,6 @@ function areaServiceNode(area) {
     serviceType: 'Photo booth hire',
     provider: { '@id': BUSINESS_ID },
     areaServed: { '@type': area.type === 'town' ? 'City' : 'AdministrativeArea', name: area.name },
-    offers: { '@type': 'Offer', priceCurrency: 'GBP', price: String(site.priceFrom), url: `${site.url}${area.href}` },
   };
 }
 
@@ -674,6 +681,7 @@ for (const booth of booths) {
       specList,
       customisation: booth.customisation,
       priceFrom: booth.priceFrom,
+      heroPriceLabel: booth.priceFrom !== null ? `${booth.name} from` : '',
     },
   });
 }
@@ -702,7 +710,7 @@ for (const event of events) {
     quoteHeading: `Get a Quote for Your ${event.name === 'Corporate Events' ? 'Corporate Event' : event.name.replace(/ies$/, 'y').replace(/s$/, '')}`,
     ctaHeading: `Ready to Book a Photo Booth for Your ${event.name === 'Corporate Events' ? 'Event' : event.name.replace(/ies$/, 'y').replace(/s$/, '')}?`,
     faqHeading: `${event.name} Photo Booth FAQs`,
-    extraSchema: [{ '@type': 'Service', '@id': `${site.url}${event.href}#service`, name: `${event.name} photo booth hire`, serviceType: 'Photo booth hire', provider: { '@id': BUSINESS_ID }, offers: { '@type': 'Offer', priceCurrency: 'GBP', price: String(site.priceFrom) } }],
+    extraSchema: [{ '@type': 'Service', '@id': `${site.url}${event.href}#service`, name: `${event.name} photo booth hire`, serviceType: 'Photo booth hire', provider: { '@id': BUSINESS_ID } }],
     linkGroups: [
       { title: 'All our booths', links: allBoothLinks() },
       { title: 'Other event types', links: linkList(events.filter((e) => e.slug !== event.slug)) },
@@ -951,6 +959,7 @@ assemble({
     boothGridHeading: 'Choose Your Perfect Booth',
     boothGridDesc: 'Eight booth styles, all with an attendant, props, a custom template and free delivery and setup.',
     model: {
+      startingOffer,
       h1Html: escapeHtml(home.h1).replace(/\bfor\b/i, '<br>for').replace(/Every Occasion/, '<span class="gold-text">Every Occasion</span>'),
       heroSubtitle: home.heroSubtitle,
       heroTagline: home.heroTagline,

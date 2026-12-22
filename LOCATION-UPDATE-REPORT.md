@@ -190,3 +190,23 @@ The work is saved in 3 commits on the branch `claude/dreamy-ptolemy-nt4sac`:
 3. `seo: sitemap and schema`
 
 They are **not pushed**, as you asked. This work space is temporary. If the session ends before the commits are pushed, they will be lost. The ZIP and the two guides have been sent to you in the chat so you have a copy.
+
+---
+
+## Fix update (22 December 2026)
+
+The owner checked the live site and found three problems. All three are fixed.
+
+1. **Retro Pod is back.** I was wrong to replace it. The old Retro Pod page is restored at `/booths/retro-pod-hire` with its old text and photo. The "inbuilt printer" wording I had removed on 14 other pages is also restored.
+2. **Vintage Retro Pod is now its own booth.** New page: `/booths/vintage-retro-pod-hire`. It has the wooden tripod photos. It is a new choice in the quote form too.
+3. **360 Booth is removed.** Its page, its card, its form option and every mention in the text are gone. The site still has eight booths (seven old ones plus the Vintage Retro Pod).
+4. **Price shows only for the LCD SlimPod.** "From £299" now appears only on the LCD SlimPod card, the LCD SlimPod page, and in sentences that are about the LCD SlimPod. Every other booth shows "Get a quote" and "Price on request". The price is also removed from the hidden Google data for the other booths.
+
+How the price works now: a booth shows a price only if its file in `data/content/booths/` has a `priceFrom` number. Only `lcd-slimpod.json` has one.
+
+Checks run after the fix: build check (67 pages OK), link and image crawl (no problems), screenshots of the home page, Magic Mirror, LCD SlimPod, Retro Pod and Vintage Retro Pod pages. `.htaccess` is not changed.
+
+Still needed from the owner:
+
+- A real photo of the Retro Pod. The current one is a supplier stock photo with a watermark.
+- The old 360 Booth address now shows the "page not found" page. Tell me if you want it to send visitors to the booths page instead (that needs a small `.htaccess` change).
