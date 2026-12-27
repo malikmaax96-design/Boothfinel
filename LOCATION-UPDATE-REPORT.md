@@ -210,3 +210,19 @@ Still needed from the owner:
 
 - A real photo of the Retro Pod. The current one is a supplier stock photo with a watermark.
 - The old 360 Booth address now shows the "page not found" page. Tell me if you want it to send visitors to the booths page instead (that needs a small `.htaccess` change).
+
+---
+
+## New look update (27 December 2026)
+
+The owner asked for a brighter site with fewer words.
+
+1. **White and gold theme.** The black background is replaced with white and warm cream. Buttons are a brighter gold with a light shine. Text gold is a deeper gold so it is easy to read on white. The big photo at the top of the home page keeps a dark tint so the white heading stays readable.
+2. **Fewer words on screen.** Long text on the home, booth, event, area and info pages is closed behind "+" headings. A visitor taps a heading to read it. The text is still in the page, so Google can still read it. Blog posts and the privacy policy stay open.
+3. **Placeholder reviews hidden.** Booth and area pages were showing two cards that said "TODO: client to supply a genuine Trustpilot review". These cards no longer show. The Trustpilot button stays.
+
+Only colours, the text panels and the review cards changed. No address, form, tracking code or `.htaccess` changed.
+
+Checks: build check (67 pages OK), link and image crawl (no problems), phone and desktop screenshots of the home, booth, area and contact pages, and the mobile menu.
+
+Still needed from the owner: real Trustpilot review text, if you want review cards back on booth and area pages.

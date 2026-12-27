@@ -26,7 +26,7 @@
   ],
   "_todo_openingHours": "TODO: client to confirm enquiry-line hours (placeholder 09:00–20:00 daily).",
   "defaultOgImage": "/images/og-default.jpg",
-  "themeColor": "#0a0a0f",
+  "themeColor": "#ffffff",
   "nav": [
     { "label": "Booths", "href": "/booths/" },
     { "label": "Events", "href": "/events/" },

@@ -10,12 +10,12 @@
           <a href="{{site.social.trustpilot}}" target="_blank" rel="noopener" class="btn-secondary">Read our reviews on Trustpilot</a>
         </div>
         <div class="review-excerpts">
-          {{#each reviews}}<figure class="review-card reveal{{#if todo}} review-card--todo{{/if}}">
+          {{#each reviews}}{{#unless todo}}<figure class="review-card reveal">
             <span class="stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
             <blockquote><p>{{text}}</p></blockquote>
             <figcaption>{{author}}</figcaption>
           </figure>
-          {{/each}}
+          {{/unless}}{{/each}}
         </div>
       </div>
     </section>

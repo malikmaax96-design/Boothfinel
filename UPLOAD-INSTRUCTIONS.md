@@ -1,3 +1,19 @@
+# New look update (27 December 2026) — do this one
+
+File to upload: `boothdrop-new-look.zip`
+
+1. Open Hostinger File Manager and go into `public_html`.
+2. Upload `boothdrop-new-look.zip` there.
+3. Tap the ZIP, choose **Extract**, then **Here, replacing existing files**, then **Extract and replace**.
+4. Delete the ZIP from `public_html`.
+5. Open the site in a private browser window. The pages should be white and gold, and the long text should be closed behind "+" headings.
+
+If the site still looks black, refresh the page two times. Your phone may be showing an old saved copy.
+
+The older steps below are already done.
+
+---
+
 # Fix update (22 December 2026) — do this one
 
 File to upload: `boothdrop-fix-update.zip`

@@ -32,7 +32,7 @@ const ROOT = path.resolve(__dirname, '..');
 const DATA = path.join(ROOT, 'data');
 const TEMPLATES = path.join(ROOT, 'templates');
 const CHECK_ONLY = process.argv.includes('--check');
-const ASSET_VERSION = '8';
+const ASSET_VERSION = '9';
 const TODAY = new Date().toISOString().slice(0, 10);
 
 /* ────────────────────────────────────────────────────────────────────────────
