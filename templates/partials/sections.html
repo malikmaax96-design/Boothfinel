@@ -1,6 +1,18 @@
-    <section class="prose-section section">
+    <section class="prose-section section{{#if collapseSections}} prose-section--collapsed{{/if}}">
       <div class="container prose">
-        {{#each sections}}<div class="prose-block reveal">
+        {{#if collapseSections}}<p class="prose-more-label">More details</p>
+        {{#each sections}}<details class="prose-item reveal">
+          <summary><h2>{{heading}}</h2></summary>
+          <div class="prose-item-body">
+            {{#each paragraphs}}<p>{{{this}}}</p>
+            {{/each}}{{#if figureHtml}}{{{figureHtml}}}
+            {{/if}}{{#if list}}<ul class="check-list">
+              {{#each list}}<li>{{this}}</li>
+              {{/each}}
+            </ul>{{/if}}
+          </div>
+        </details>
+        {{/each}}{{else}}{{#each sections}}<div class="prose-block reveal">
           <h2>{{heading}}</h2>
           {{#each paragraphs}}<p>{{{this}}}</p>
           {{/each}}{{#if figureHtml}}{{{figureHtml}}}
@@ -9,6 +21,6 @@
             {{/each}}
           </ul>{{/if}}
         </div>
-        {{/each}}
+        {{/each}}{{/if}}
       </div>
     </section>

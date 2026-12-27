@@ -32,7 +32,7 @@ const ROOT = path.resolve(__dirname, '..');
 const DATA = path.join(ROOT, 'data');
 const TEMPLATES = path.join(ROOT, 'templates');
 const CHECK_ONLY = process.argv.includes('--check');
-const ASSET_VERSION = '7';
+const ASSET_VERSION = '8';
 const TODAY = new Date().toISOString().slice(0, 10);
 
 /* ────────────────────────────────────────────────────────────────────────────
@@ -576,6 +576,9 @@ function baseContext(page) {
   };
 }
 
+// Long copy on these page kinds is shown as closed "read more" panels; articles and legal text stay open.
+const COLLAPSED_SECTION_KINDS = new Set(['home', 'booth', 'event', 'area', 'page']);
+
 function assemble(page) {
   const canonical = `${site.url}${page.url}`;
   const ogImage = page.ogImage ? `${site.url}${page.ogImage}` : `${site.url}${site.defaultOgImage}`;
@@ -589,6 +592,7 @@ function assemble(page) {
     h1: page.h1,
     intro: page.intro,
     sections: (page.sections || []).map((s) => (s.figure ? { ...s, figureHtml: figure(s.figure.image, s.figure.caption) } : s)),
+    collapseSections: COLLAPSED_SECTION_KINDS.has(page.kind) && page.url !== '/privacy-policy',
     faqs: page.faqs || [],
     breadcrumbs,
     canonical,

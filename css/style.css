@@ -2008,3 +2008,18 @@ a.service-card { display: block; }
 @media (max-width: 900px) { .bd-hero-img-wrap--captioned { aspect-ratio: 4/5; max-height: 460px; max-width: 420px; margin-inline: auto; width: 100%; } }
 @media (max-width: 1000px) { .event-gallery-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 600px) { .event-gallery-grid { grid-template-columns: 1fr; } }
+
+/* === COLLAPSED COPY ("read more" panels) === */
+.prose-section--collapsed { padding: 3rem 0; }
+.prose-more-label { color: var(--gold); font-size: 0.8rem; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 1rem; }
+.prose-item { background: var(--dark-3); border: 1px solid rgba(201,168,76,0.12); border-radius: var(--radius-sm); }
+.prose-item + .prose-item { margin-top: 0.75rem; }
+.prose-item[open] { border-color: rgba(201,168,76,0.4); }
+.prose-item summary { cursor: pointer; list-style: none; padding: 1rem 3rem 1rem 1.25rem; position: relative; }
+.prose-item summary::-webkit-details-marker { display: none; }
+.prose-item summary::after { content: '+'; position: absolute; right: 1.25rem; top: 50%; transform: translateY(-50%); color: var(--gold); font-size: 1.4rem; font-weight: 300; }
+.prose-item[open] summary::after { content: '\2212'; }
+.prose-item summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; border-radius: var(--radius-sm); }
+.prose-item summary h2 { font-family: 'Inter', sans-serif; font-size: 1.02rem; font-weight: 600; margin: 0; line-height: 1.4; }
+.prose-item-body { padding: 0 1.25rem 1.25rem; }
+.prose-item-body p { font-size: 1rem; }
