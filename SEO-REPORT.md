@@ -274,3 +274,5 @@ Added town pages for Harrow, Wembley, Ilford, Romford, Croydon, Enfield, Southen
 
 **After deploying:** send one real test enquiry from a phone, check the inbox **and the spam folder** of `info.boothdrop@boothdrop.co.uk` (mark it "Not spam" if needed), and confirm `boothdrop-enquiries/enquiries-YYYY-MM.csv` appears next to `public_html` in File Manager.
 
+
+**Live check (1 Jan 2027, 17:27 UK).** Deployed from `boothdrop-FORM-FIX-2027-01-01.zip`. `/`, `/contact`, `/booths/` and the Christmas page now serve the current build and all post to `/enquiry.php`, which answers GET with 405 (PHP is running). A browser test submission from a UK connection reached `/thank-you`, and the client confirmed the email arrived in the **inbox** (not spam) with every field correct.
