@@ -32,7 +32,7 @@ const ROOT = path.resolve(__dirname, '..');
 const DATA = path.join(ROOT, 'data');
 const TEMPLATES = path.join(ROOT, 'templates');
 const CHECK_ONLY = process.argv.includes('--check');
-const ASSET_VERSION = '6';
+const ASSET_VERSION = '7';
 const TODAY = new Date().toISOString().slice(0, 10);
 
 /* ────────────────────────────────────────────────────────────────────────────
@@ -1075,6 +1075,26 @@ if (!CHECK_ONLY) {
     .join('\n');
   const htaccess = readText(path.join(TEMPLATES, 'htaccess.txt')).replace('{{REDIRECTS}}', redirectLines);
   writeFile('.htaccess', htaccess);
+
+  /* Quote form handler (PHP on the site's own host) from template + site facts */
+  const phpString = (value) => {
+    const str = String(value);
+    if (/[\u0000-\u001f\u007f]/.test(str)) throw new Error(`Refusing control characters in enquiry.php setting: ${JSON.stringify(str)}`);
+    return str.replace(/\\/g, '\\\\').replace(/'/g, "\\'");
+  };
+  const enquiryPhp = readText(path.join(TEMPLATES, 'enquiry.php')).replace(/\{\{cfg\.([A-Z_]+)\}\}/g, (token, key) => {
+    const values = {
+      TO_EMAIL: site.email,
+      SUBJECT: site.formSubject,
+      SITE_ORIGIN: site.url,
+      PHONE_DISPLAY: site.phoneDisplay,
+      PHONE_TEL: site.phoneTelLink,
+      WHATSAPP: site.whatsapp,
+    };
+    if (!(key in values) || !values[key]) throw new Error(`templates/enquiry.php: no value for ${token}`);
+    return phpString(values[key]);
+  });
+  writeFile('enquiry.php', enquiryPhp);
 
   /* Page manifest for the report */
   const manifest = pages

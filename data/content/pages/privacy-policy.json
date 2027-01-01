@@ -24,7 +24,7 @@
     {
       "heading": "How enquiries are delivered",
       "paragraphs": [
-        "Our quote form is delivered to us by email through FormSubmit, a third-party form-handling service, and we may also open a pre-filled WhatsApp message on your device so you can send the same details to us directly if you prefer. WhatsApp is operated by Meta and is subject to its own privacy policy.",
+        "Our quote form is processed on our own web server, which emails your details to us and keeps a copy in a private file on our hosting account so that no enquiry is lost if an email goes astray. Only we can access that file. If the form cannot be sent, the page offers to open a pre-filled WhatsApp message or email on your device so you can send the same details to us directly. WhatsApp is operated by Meta and is subject to its own privacy policy.",
         "This website is hosted by Hostinger. Fonts are loaded from Google Fonts, which may record your IP address when the font files are requested. We do not run advertising trackers on this site."
       ]
     },

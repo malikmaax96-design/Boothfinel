@@ -166,27 +166,92 @@
     if (!form) return;
     var button = document.getElementById('enquirySubmitBtn');
     var status = document.getElementById('formStatus');
-    var handler = form.dataset.handler;
+    var endpoint = form.getAttribute('action');
     var whatsapp = form.dataset.whatsapp;
-    if (!handler || !window.fetch || !window.FormData) return; // native POST fallback
+    var email = form.dataset.email;
+    var THANK_YOU_URL = '/thank-you';
+    var TIMEOUT_MS = 20000;
+    // Without fetch the browser posts natively to the same endpoint, which redirects to the thank-you page.
+    if (!endpoint || !window.fetch || !window.FormData) return;
 
-    function setStatus(message, isError) {
-      if (!status) return;
-      status.textContent = message;
-      status.classList.toggle('is-error', Boolean(isError));
-      status.classList.toggle('is-success', !isError && Boolean(message));
-    }
+    var sending = false;
 
     function fieldValue(name) {
       var field = form.elements[name];
       return field && typeof field.value === 'string' ? field.value.trim() : '';
     }
 
-    var nativeFallbackArmed = false;
+    function clearStatus() {
+      if (!status) return;
+      while (status.firstChild) status.removeChild(status.firstChild);
+      status.classList.remove('is-error', 'is-success');
+    }
+
+    function setStatus(message, isError) {
+      clearStatus();
+      if (!status) return;
+      status.appendChild(document.createTextNode(message));
+      status.classList.add(isError ? 'is-error' : 'is-success');
+    }
+
+    function setBusy(busy) {
+      sending = busy;
+      if (!button) return;
+      if (busy) {
+        button.dataset.label = button.textContent;
+        button.textContent = 'Sending\u2026';
+      } else if (button.dataset.label) {
+        button.textContent = button.dataset.label;
+      }
+      button.disabled = busy;
+      button.setAttribute('aria-busy', busy ? 'true' : 'false');
+    }
+
+    function enquiryText() {
+      return 'New photo booth enquiry from boothdrop.co.uk\n' +
+        'Name: ' + fieldValue('name') + '\n' +
+        'Phone: ' + fieldValue('phone') + '\n' +
+        'Email: ' + fieldValue('email') + '\n' +
+        'Event date: ' + (fieldValue('event_date') || 'Not given') + '\n' +
+        'Event type: ' + fieldValue('event_type') + '\n' +
+        'Postcode: ' + (fieldValue('postcode') || 'Not given') + '\n' +
+        'Booth: ' + (fieldValue('booth') || 'Not sure yet') + '\n' +
+        'Notes: ' + (fieldValue('notes').slice(0, 1200) || 'None');
+    }
+
+    function addLink(href, label, newTab) {
+      var link = document.createElement('a');
+      link.href = href;
+      link.textContent = label;
+      link.className = 'form-whatsapp-link';
+      if (newTab) { link.target = '_blank'; link.rel = 'noopener'; }
+      status.appendChild(document.createElement('br'));
+      status.appendChild(link);
+    }
+
+    // Delivery failed: keep every answer in the form and offer one-tap routes that carry the same details.
+    function showDeliveryFallback(message) {
+      setStatus(message + ' Your details are still filled in, so you can send them in one tap:', true);
+      if (!status) return;
+      var text = enquiryText();
+      if (whatsapp) addLink(whatsapp + '?text=' + encodeURIComponent(text), 'Send these details on WhatsApp', true);
+      if (email) {
+        addLink('mailto:' + email + '?subject=' + encodeURIComponent('Photo booth enquiry') +
+          '&body=' + encodeURIComponent(text), 'Send these details by email', false);
+      }
+    }
+
+    function focusFirstInvalid(fields) {
+      var names = Object.keys(fields || {});
+      for (var i = 0; i < names.length; i++) {
+        var field = form.elements[names[i]];
+        if (field && typeof field.focus === 'function') { field.focus(); return; }
+      }
+    }
 
     form.addEventListener('submit', function (event) {
-      if (nativeFallbackArmed) return; // let the browser POST natively
       event.preventDefault();
+      if (sending) return;
       if (fieldValue('_honey')) return; // bot
       if (!form.checkValidity()) {
         form.reportValidity();
@@ -194,59 +259,45 @@
         return;
       }
 
-      var payload = new FormData(form);
-      var summary = {
-        booth: fieldValue('booth') || 'Not sure yet',
-        name: fieldValue('name'),
-        phone: fieldValue('phone'),
-        email: fieldValue('email'),
-        date: fieldValue('event_date') || 'Not given',
-        type: fieldValue('event_type'),
-        postcode: fieldValue('postcode') || 'Not given',
-        notes: fieldValue('notes') || 'None'
-      };
+      setBusy(true);
+      clearStatus();
 
-      var originalLabel = button ? button.textContent : '';
-      if (button) { button.disabled = true; button.textContent = 'Sending\u2026'; }
-      setStatus('');
+      var controller = typeof AbortController === 'function' ? new AbortController() : null;
+      var timer = controller ? window.setTimeout(function () { controller.abort(); }, TIMEOUT_MS) : null;
 
-      fetch(handler, { method: 'POST', body: payload, headers: { Accept: 'application/json' } })
+      fetch(endpoint, {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { Accept: 'application/json' },
+        credentials: 'same-origin',
+        signal: controller ? controller.signal : undefined
+      })
         .then(function (response) {
-          return response.json().catch(function () { return {}; }).then(function (data) {
-            if (!response.ok || (data && data.success === 'false')) {
-              throw new Error((data && data.message) || ('Form service responded ' + response.status));
-            }
-            return data;
+          return response.json().catch(function () { return null; }).then(function (data) {
+            return { status: response.status, ok: response.ok && Boolean(data && data.ok), data: data || {} };
           });
         })
-        .then(function () {
-          setStatus('Thank you! Your enquiry has been sent. We reply within 24 hours.', false);
-          form.reset();
-          if (whatsapp) {
-            var text = 'New enquiry from boothdrop.co.uk\n' +
-              'Booth: ' + summary.booth + '\n' +
-              'Name: ' + summary.name + '\n' +
-              'Phone: ' + summary.phone + '\n' +
-              'Email: ' + summary.email + '\n' +
-              'Date: ' + summary.date + '\n' +
-              'Event: ' + summary.type + '\n' +
-              'Postcode: ' + summary.postcode + '\n' +
-              'Notes: ' + summary.notes;
-            var link = document.createElement('a');
-            link.href = whatsapp + '?text=' + encodeURIComponent(text);
-            link.textContent = 'Send the same details to us on WhatsApp';
-            link.target = '_blank';
-            link.rel = 'noopener';
-            link.className = 'form-whatsapp-link';
-            if (status) { status.appendChild(document.createTextNode(' ')); status.appendChild(link); }
+        .then(function (result) {
+          if (timer) window.clearTimeout(timer);
+          if (result.ok) {
+            setStatus('Thank you! Your enquiry has been sent.', false);
+            window.location.assign(THANK_YOU_URL);
+            return;
           }
-          if (button) { button.disabled = false; button.textContent = originalLabel; }
+          setBusy(false);
+          if (result.status === 422) {
+            var fields = result.data.fields || {};
+            var messages = Object.keys(fields).map(function (key) { return fields[key]; });
+            setStatus(messages.length ? messages.join(' ') : 'Please check your details and try again.', true);
+            focusFirstInvalid(fields);
+            return;
+          }
+          showDeliveryFallback(result.data.message || 'Sorry, we could not send your enquiry just now.');
         })
         .catch(function () {
-          // Network or service failure: hand over to a normal POST so the lead still arrives.
-          setStatus('One moment, sending your enquiry another way\u2026', false);
-          nativeFallbackArmed = true;
-          if (typeof form.requestSubmit === 'function') form.requestSubmit(); else form.submit();
+          if (timer) window.clearTimeout(timer);
+          setBusy(false);
+          showDeliveryFallback('Sorry, we could not send your enquiry just now.');
         });
     });
   }

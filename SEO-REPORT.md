@@ -213,7 +213,7 @@ Sticky mobile call/quote bar on every page; one reusable quote form partial (nam
 5. **Citations**: submit consistent NAP (name, phone, website) to Bing Places, Apple Business Connect, Yell, Thomson Local, Hitched/Bridebook/Add to Event (wedding directories), and Trustpilot's business profile.
 6. **Trustpilot**: generate the TrustBox widget code and send it over (see TODO above).
 7. **Analytics**: no analytics tag existed; if GA4/Tag Manager is wanted, add the snippet to `templates/layout.html` and rebuild (consider a cookie banner for GDPR).
-8. **Email deliverability for FormSubmit**: the AJAX endpoint is already active for `info.boothdrop@boothdrop.co.uk`; the native (no-JS) fallback uses the standard endpoint, which FormSubmit activates with a one-time confirmation email on first submission.
+8. **Email deliverability**: FormSubmit was replaced on 1 Jan 2027 (see the update at the end). Add an SPF record for `boothdrop.co.uk` at the DNS host (name.com); there is none today, which weakens delivery of both the website's enquiry emails and normal Gmail replies to customers.
 
 ## 5. Lighthouse (mobile, simulated 4G, run locally against a Node server with the Apache clean-URL rules emulated; web fonts and the BoothBook iframe were blocked by the sandbox, so live numbers will differ slightly)
 
@@ -258,3 +258,19 @@ Five photos supplied by the client were added (Selfie Mirror Pod, Party Booth, R
 ## Update (18 Nov 2026): 10 more area pages
 
 Added town pages for Harrow, Wembley, Ilford, Romford, Croydon, Enfield, Southend, Colchester, Maidstone and Guildford (84 pages in total, 35 town pages). They were chosen for search demand and winnability: high-volume London boroughs with large Asian-wedding and family-celebration markets (Harrow, Wembley, Ilford, Croydon, Enfield, Romford), plus the largest towns in Essex, Kent and Surrey not yet covered. Each links to its London area or county page, three neighbours, every booth and every event page, and has a `/photobooth-for-hire-in-{slug}` safety redirect. Also corrected the Essex page, which wrongly called Chelmsford the county's only city (Southend and Colchester became cities in 2022). Checks: 0 broken links, valid HTML.
+
+## Update (1 Jan 2027): quote form moved off FormSubmit
+
+**Incident.** A customer and the client reported that the quote form would not send. The screen recording shows the form stuck on "Sending…", then the browser landing on "This site can't be reached: formsubmit.co's server IP address could not be found" (`ERR_NAME_NOT_RESOLVED`). WHOIS shows `formsubmit.co` in registry status **clientHold since 30 Dec 2026 14:39 UTC**, so the domain does not resolve anywhere and every enquiry sent since then was lost. Separately, the live `/`, `/contact` and `/booths/` were still old builds posting to the original, never-activated `formsubmit.co/info.boothdrop@…` address (old files left on the server), so enquiries from those pages may not have been arriving before the outage either.
+
+**Fix.** The form now posts to `/enquiry.php` on the site's own Hostinger server (generated from `templates/enquiry.php` with values from `data/site.json`). No third-party form service is involved.
+- Each valid enquiry is emailed to `info.boothdrop@boothdrop.co.uk` (Reply-To set to the customer) **and** appended to a private monthly CSV in `boothdrop-enquiries/`, one folder above `public_html`, which is never served over HTTP. A lead is kept even if an email is delayed or filtered.
+- Validation of every field on the server, UTF-8 and control-character stripping (no email header injection), honeypot, same-site Origin/Referer check, 20 KB body limit, 6 submissions per IP per 15 minutes, a daily email cap of 150 (overflow is still written to the CSV), and spreadsheet formula-injection guarding in the CSV. Compatible with PHP 7.4 to 8.3, with or without mbstring.
+- Browser: 20-second timeout, and the visitor goes to `/thank-you` on success. If delivery fails, the visitor stays on the page with their answers intact and gets one-tap "Send these details on WhatsApp" and "Send these details by email" links carrying the full enquiry, instead of being sent to a dead third-party page. Without JavaScript the form still posts natively and redirects to `/thank-you`.
+- Asset version bumped to `v=7` so phones drop the cached old script (JS is cached for a year).
+- The privacy policy's "How enquiries are delivered" section now describes the new flow.
+
+**Verified locally** (PHP 8.3 built-in server with the clean-URL rules emulated and a capturing sendmail): 18/18 Playwright checks on an emulated iPhone 13, covering success, browser validation, network failure, server 500, server 422, no-JS submission and the home-page form. curl checks covered 405, 413, 403 (foreign and `null` origin), honeypot, 422, header-injection attempts (neutralised), the exact rate-limit boundary and the CSV output.
+
+**After deploying:** send one real test enquiry from a phone, check the inbox **and the spam folder** of `info.boothdrop@boothdrop.co.uk` (mark it "Not spam" if needed), and confirm `boothdrop-enquiries/enquiries-YYYY-MM.csv` appears next to `public_html` in File Manager.
+

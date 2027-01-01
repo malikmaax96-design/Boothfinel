@@ -5,12 +5,7 @@
           <h2 class="section-title">{{quoteHeading}}</h2>
           <p class="section-desc">Tell us about your event and we will reply with a quote within 24 hours.</p>
         </div>
-        <form class="cq-form reveal" id="enquiryForm" action="{{site.formHandlerFallback}}" method="POST" accept-charset="UTF-8" data-handler="{{site.formHandler}}" data-whatsapp="{{site.whatsapp}}" novalidate>
-          <!-- FormSubmit settings (hashed, activated endpoint; the visitor's "email" field sets the reply-to automatically) -->
-          <input type="hidden" name="_subject" value="{{site.formSubject}}">
-          <input type="hidden" name="_captcha" value="false">
-          <input type="hidden" name="_template" value="table">
-          <input type="hidden" name="_next" value="{{site.formNext}}">
+        <form class="cq-form reveal" id="enquiryForm" action="{{site.formEndpoint}}" method="POST" accept-charset="UTF-8" data-whatsapp="{{site.whatsapp}}" data-email="{{site.email}}" novalidate>
           <input type="hidden" name="page" value="{{canonical}}">
           <input type="text" name="_honey" class="cq-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
           <div class="cq-form-row">
